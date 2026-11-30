@@ -51,6 +51,12 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Hub build: regenerate story pages [skip ci]"
+            # NOTE: [skip actions] skips GitHub Actions (belt-and-suspenders
+            # alongside the `if: github.actor != 'VNC Hub Build'` guard above)
+            # WITHOUT also telling Netlify to skip the deploy.
+            # Do NOT use [skip ci] here — Netlify respects it and the hub
+            # ends up serving stale story data because this commit (which
+            # updates site/stories.json and per-story HTML) is not published.
+            git commit -m "Hub build: regenerate story pages [skip actions]"
             git push
           fi
