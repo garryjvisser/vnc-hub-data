@@ -3139,5 +3139,170 @@
     "added_at": "2026-11-30T13:48:52Z",
     "approved": true,
     "vn_commentary": "5.5% isn't a blocking position, but it's a loud signal — and it puts a price on every other Montney junior with LNG-tied upside. LetkoBrosseau's 0.8x vs 1.6x PV comparison is the one number other shareholders will see before they vote in January. If the deal survives the vote at $13.55, it anchors the WCSB Montney valuation floor; if CNQ is forced to bump, every subsequent deal gets repriced upward. Either way, this is the most important shareholder vote of the Western Canadian M&A wave this year."
+  },
+  {
+    "hash": "4f9e1a9e613482e7",
+    "title": "CER issues Administrative Monetary Penalties to Westcoast Energy GP and Ogilvie Mountain Holdings — first federal AMPs of 2026",
+    "url": "https://www.canada.ca/en/canada-energy-regulator/news/2026/11/canada-energy-regulator-issues-monetary-penalties-to-westcoast-energy-gp-inc-and-ogilvie-mountain-holdings-lp.html",
+    "source": "Canada Energy Regulator",
+    "jurisdiction": "Federal",
+    "published_at": "2026-11-19",
+    "excerpt": "The Canada Energy Regulator issued its first two Administrative Monetary Penalties of 2026 against Westcoast Energy GP Inc. (AMP-002-2026, on behalf of Westcoast Energy Limited Partnership) and Ogilvie Mountain Holdings LP (AMP-001-2026). Both follow Inspection Officer Orders issued in 2025 related to compliance issues on CER-regulated pipeline operations. AMPs are the CER's top-tier compliance tool short of prosecution and signal escalation from the earlier IOOs.",
+    "categories": [
+      "regulatory",
+      "pipeline",
+      "safety",
+      "oil",
+      "gas"
+    ],
+    "keywords_matched": [
+      "CER",
+      "AMP",
+      "administrative monetary penalty",
+      "Westcoast Energy",
+      "Ogilvie Mountain",
+      "enforcement",
+      "inspection officer order"
+    ],
+    "score": 95,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "This is the kind of file nobody wants to be on. The CER rarely issues AMPs — these are the first two of 2026 — and both came after Inspection Officer Orders in 2025 that the operators apparently didn't close out to the regulator's satisfaction. The lesson I pass on to every client with federal pipeline exposure: when an IOO lands, treat the corrective action plan like a board-level deliverable, not a field-level one. Document the close-out, get sign-off from the IO, and keep the paper trail. An AMP against your name on the CER's public enforcement dashboard is reputational damage you'll be explaining to insurers, shippers and lenders for years."
+  },
+  {
+    "hash": "833d62890b89386b",
+    "title": "BCER TU 2026-21 — Application Management System updates for Renewable Investigative Use Licence",
+    "url": "https://www.bc-er.ca/news/updates-to-the-ams-for-renewable-investigative-use-licence-tu-2026-21/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-11-30",
+    "excerpt": "BCER issued Technical Update 2026-21 covering changes to its Application Management System (AMS) for Renewable Investigative Use Licences. The update is the latest in BCER's steady build-out of permitting infrastructure under its expanded mandate for renewable energy projects (wind, solar, hydrogen) beyond its traditional oil and gas remit.",
+    "categories": [
+      "regulatory",
+      "power_electricity"
+    ],
+    "keywords_matched": [
+      "BCER",
+      "TU 2026-21",
+      "renewable",
+      "investigative use licence",
+      "application management system"
+    ],
+    "score": 55,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "BCER has been pushing TUs through the AMS almost monthly as it stands up the renewable mandate, and TU 2026-21 is another piece of that scaffolding. If you're an operator looking at wind, solar or geothermal investigative work in BC, check the updated AMS workflow before your next submission — the forms and fields have been moving targets all year. For our clients, we treat each AMS TU as a trigger to audit the application templates we have on file."
+  },
+  {
+    "hash": "6faa9eed45e42acc",
+    "title": "BCER Environmental Protection Notice — LNG Canada discharge of air emissions (Nov 12)",
+    "url": "https://www.bc-er.ca/news/environmental-protection-notice-lng-canada-development-inc/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-11-12",
+    "excerpt": "BCER posted an Environmental Protection Notice regarding LNG Canada Development Inc.'s discharge of air emissions at the Kitimat facility. This precedes the BCER's November 26 amendment of the Black Smoke Order (IU 2026-09) and forms part of the ongoing compliance file on LNG Canada's Phase 1 operations and Phase 2 build-out.",
+    "categories": [
+      "environmental",
+      "lng",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "BCER",
+      "LNG Canada",
+      "environmental protection notice",
+      "air emissions",
+      "Kitimat"
+    ],
+    "score": 80,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "LNG Canada's compliance file is getting noisier. This EPN pre-dated the amended Black Smoke Order by two weeks, and together they tell the story the industry needs to internalize: Canada's flagship LNG asset is being managed under active regulatory attention, not a honeymoon. Every LNG operator — Ksi Lisims, Woodfibre, Cedar, Tilbury — should be reading the LNG Canada file as the template for what BCER expects on flaring, black smoke, continuous emissions monitoring and public notice obligations. Build the systems before you need them, not after an EPN."
+  },
+  {
+    "hash": "0133b99f8a53bc6b",
+    "title": "BCER Environmental Protection Notice — Woodfibre LNG discharge of effluent (Nov 5)",
+    "url": "https://www.bc-er.ca/news/environmental-protection-notice-woodfibre-lng-general-partner-inc-2/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-11-05",
+    "excerpt": "BCER posted an Environmental Protection Notice regarding Woodfibre LNG General Partner Inc.'s discharge of effluent at the Squamish site. The notice relates to construction-phase discharges and is the second Woodfibre EPN in recent weeks (an October 29 EPN addressed air emissions).",
+    "categories": [
+      "environmental",
+      "lng",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "BCER",
+      "Woodfibre LNG",
+      "effluent discharge",
+      "environmental protection notice",
+      "Squamish"
+    ],
+    "score": 75,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "Woodfibre is under construction and the EPN pattern — two in two weeks (effluent, then air) — tells me the project is in that messy pre-commissioning phase where discharges don't yet match the permit envelopes the operator negotiated three years ago. The fix is almost always process: tighten your sampling cadence, your exceedance reporting, and your notification chain with BCER's environmental assessment inspectors. If you're a construction contractor on any BC LNG site, know whose name goes on the EPN when a parameter trips — it won't be yours, but you'll be explaining it to your prime for a long time."
+  },
+  {
+    "hash": "8dc630a47f070808",
+    "title": "CER opens oral hearings on Powell River Energy electricity export application",
+    "url": "https://cer-rec.gc.ca/en/about/news-room/whats-new/2026/oral-hearing-begin-powell-river-energy-electricity-export-application.html",
+    "source": "Canada Energy Regulator",
+    "jurisdiction": "Federal",
+    "published_at": "2026-11-16",
+    "excerpt": "The Canada Energy Regulator began oral hearings on Powell River Energy Inc.'s application for an electricity export permit. Oral hearings are reserved for the small subset of CER applications that attract significant intervention or raise Indigenous rights, trade or market issues the written record can't resolve.",
+    "categories": [
+      "regulatory",
+      "power_electricity"
+    ],
+    "keywords_matched": [
+      "CER",
+      "oral hearing",
+      "Powell River Energy",
+      "electricity export",
+      "export permit"
+    ],
+    "score": 55,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "Oral hearings at the CER for an electricity export permit are rare and worth watching. The federal regime for cross-border power is where the AESO pricing debate, Alberta's data-centre strategy and BC's clean-energy exports all meet. For anyone shipping power south, the Powell River panel's reasoning on market harm, Indigenous consultation and climate test criteria will become reference material for the next application cycle."
+  },
+  {
+    "hash": "109507b3ca8bf810",
+    "title": "CER CEO responds to Minister on 'Getting Major Projects Built in Canada' direction",
+    "url": "https://cer-rec.gc.ca/en/about/news-room/whats-new/2026/execcor-letter-ceo-response-major-projects-built.html",
+    "source": "Canada Energy Regulator",
+    "jurisdiction": "Federal",
+    "published_at": "2026-11-30",
+    "excerpt": "The CER CEO issued a formal response to the Minister of Energy and Natural Resources regarding federal direction to accelerate major projects. The correspondence is the regulator's public position on how CER will balance its statutory safety and environmental mandate against the government's one-economy, build-faster push through the One Canadian Economy Act and the Major Projects Office.",
+    "categories": [
+      "regulatory",
+      "pipeline",
+      "oil",
+      "gas"
+    ],
+    "keywords_matched": [
+      "CER",
+      "major projects",
+      "Minister",
+      "Energy and Natural Resources",
+      "One Canadian Economy"
+    ],
+    "score": 60,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-01T13:48:30Z",
+    "approved": true,
+    "vn_commentary": "Read this letter — it's the CER signalling where the guard-rails are in the Carney government's build-faster agenda. The MPO, the designated projects list and the new IAAC streamlining all run through whatever operational posture the CER adopts. For operators with pipeline, power line or export applications in the queue, the CEO's language on timelines, hearing scope and conditions is the clearest read we have on how 'efficient' CER processes will actually look over the next 18 months."
   }
 ]
