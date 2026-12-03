@@ -3364,5 +3364,60 @@
     "added_at": "2026-12-03T13:48:12Z",
     "approved": true,
     "vn_commentary": "The CER is telling the market what the midstream and upstream guys I work with already know: the WCSB gas price deck, Montney drilling programs, and Coastal GasLink utilization all now depend on LNG Phase 2 and the Pacific coast projects hitting their construction milestones on schedule. For compliance planning that means the CSA Z276 workload, BCER Environmental Protection Notices (we've seen three on LNG Canada and Woodfibre in the last six weeks alone), and First Nation consultation files are going to keep stacking up for the next decade. If you're an upstream operator feeding one of these facilities, your emissions intensity, methane reporting, and venting plans are now export-market gating items — not just AER paperwork. Build that into your 2027 compliance budget."
+  },
+  {
+    "hash": "ecb333b59de358e8",
+    "title": "AER Bulletin 2026-44 — Invitation for Feedback on Revisions to Directive 011: Estimated Liability (comment period open)",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-44",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-10-29",
+    "excerpt": "AER opened the public comment period on proposed revisions to Directive 011: Estimated Liability. The revisions update closure cost assumptions for pipeline abandonment, single-well batteries, certain multiwell batteries, and well remediation and reclamation — the four categories previewed in the Oct/Nov information sessions (Bulletin 2026-43). D011 is the foundation of the Licensee Capability Assessment (LCA), the annual closure quota, the SSLA process, the orphan fund levy and every transfer decision under Directive 088 — so these cost parameters flow directly into every operator's liability number.",
+    "categories": [
+      "regulatory",
+      "llr_aro"
+    ],
+    "keywords_matched": [
+      "AER",
+      "Directive 011",
+      "Bulletin 2026-44",
+      "Estimated Liability",
+      "LCA",
+      "closure quota",
+      "liability management"
+    ],
+    "score": 94,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-03T20:42:36Z",
+    "approved": true,
+    "vn_commentary": "This is the one liability file every AB licensee needs to put a reviewer on right now. D011 is where your closure quota, your transfer eligibility under D088, your SSLA triggers and your orphan fund levy all start — so a change to the pipeline abandonment grid, the single-well battery costs, the multiwell battery assumptions or the remediation and reclamation numbers moves your liability figure, your LCA score, and what you owe to the orphan fund in one step. For operators in my book, three immediate actions: (1) pull the draft D011 and run your inactive inventory against the new costs before the comment window closes to see whether your closure quota is going up or down, (2) model the LCA sensitivity — a licensee near a threshold may move categories, (3) if the proposed numbers would blow out a specific class of your assets (say your legacy multiwell batteries or your sour pipelines), get a written submission in before deadline. AER liability directives rarely move backward once they land in final form. The public comment process is where this gets shaped — use it."
+  },
+  {
+    "hash": "d3ebbb0c14204fe7",
+    "title": "AER Bulletin 2026-43 — Information sessions on proposed Directive 011 revisions (pipelines, single/multiwell batteries, remediation & reclamation)",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-43",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-10-21",
+    "excerpt": "Ahead of the public comment period, AER scheduled three virtual information sessions on proposed Directive 011 revisions: Pipeline Estimated Liability (Nov 16), Single-Well and Multiwell Batteries Estimated Liability (Nov 24), and Well Remediation and Reclamation Estimated Liability (Nov 26). Each ran 30 minutes plus Q&A. Support channels: LMEngagement@aer.ca; pipeline-only licensees directed to liabilitymanagement@aer.ca. Sessions have now closed; the companion Bulletin 2026-44 (Oct 29) opened the written comment period.",
+    "categories": [
+      "regulatory",
+      "llr_aro"
+    ],
+    "keywords_matched": [
+      "AER",
+      "Directive 011",
+      "Bulletin 2026-43",
+      "Estimated Liability",
+      "information sessions",
+      "liability management"
+    ],
+    "score": 80,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-03T20:42:36Z",
+    "approved": true,
+    "vn_commentary": "The session structure tells you how AER is scoping the D011 rewrite — pipelines, single-well and multiwell batteries, and remediation-and-reclamation are being treated as four separate cost moves, not a single blended revision. That matters for how you build your comment submission under Bulletin 2026-44: if you have mixed asset classes, the sensitivity analysis needs to run per class because the direction of change may differ. If you missed the sessions (Nov 16, 24, 26 have all passed), the content I pass to clients is the same: track the draft D011, model your inventory against the new numbers, and if a specific asset class moves materially, put a written submission in before the AER closes the window."
   }
 ]
