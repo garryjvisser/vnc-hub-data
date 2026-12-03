@@ -3304,5 +3304,65 @@
     "added_at": "2026-12-01T13:48:30Z",
     "approved": true,
     "vn_commentary": "Read this letter — it's the CER signalling where the guard-rails are in the Carney government's build-faster agenda. The MPO, the designated projects list and the new IAAC streamlining all run through whatever operational posture the CER adopts. For operators with pipeline, power line or export applications in the queue, the CEO's language on timelines, hearing scope and conditions is the clearest read we have on how 'efficient' CER processes will actually look over the next 18 months."
+  },
+  {
+    "hash": "3388a70a58b809f5",
+    "title": "Alberta Bill 45 Natural Gas Infrastructure Act passes third reading — Crown corporations now possible for gas pipeline build-out",
+    "url": "https://boereport.com/2026/12/02/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/",
+    "source": "BOE Report (Canadian Press)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-02",
+    "excerpt": "Alberta's Bill 45, the Natural Gas Infrastructure Act, cleared third reading on Dec 1 after a late-stage amendment removed the pre-existing system planning agreements section. The legislation gives the province expanded authority over gas pipeline planning and the ability to stand up Crown corporations to build new transmission lines if industry does not meet oilsands, data centre, and industrial demand. TC Energy CEO Francois Poirier — who warned in a Nov 21 letter to Premier Smith that the bill risked 'market instability' — reversed course and endorsed it in the government release, as did Canadian Utilities (ATCO) CEO who said Bill 45 'provides greater certainty for the sector.' The Act comes into force upon proclamation; no proclamation date set.",
+    "categories": [
+      "regulatory",
+      "gas",
+      "pipeline",
+      "data_centers"
+    ],
+    "keywords_matched": [
+      "Alberta",
+      "Bill 45",
+      "natural gas",
+      "pipeline",
+      "Crown corporation",
+      "TC Energy",
+      "ATCO"
+    ],
+    "score": 92,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-03T13:48:12Z",
+    "approved": true,
+    "vn_commentary": "This is the biggest Alberta energy policy shift since the TIER redesign — the province can now build and own gas pipelines directly through Crown corporations if private proponents won't move on oilsands, data centre, and industrial load growth. The TC Energy reversal from 'market instability' warning on Nov 21 to open endorsement on Dec 2 tells you how fast the ground shifted once the amendment stripped the system planning agreements section. For operators I work with, the near-term question is whether the province's eventual Crown gas-transmission corp will set its own tariff and interconnection rules separate from NGTL, which would create two parallel regimes to comply with. Watch for the proclamation date — nothing changes on the ground until then — and track which classes of load (oilsands expansion, AESO BYOG hyperscale, petrochem) get named as triggering the 'last resort' build authority. The regulatory framework around those Crown entities is where the real compliance work will land next year."
+  },
+  {
+    "hash": "e573a230dbd56846",
+    "title": "CER Market Snapshot — Canada entered the global LNG market in 2025; further growth hinges on new project development",
+    "url": "https://neb-one.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-after-canada-entered-global-lng-market-in-2025-growth-hinges-on-new-project-development.html",
+    "source": "Canada Energy Regulator",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-02",
+    "excerpt": "The CER's latest Market Snapshot assesses Canada's first full year as a global LNG exporter following LNG Canada Phase 1 first cargo in 2025. The analysis frames ongoing production, pipeline, and export growth as contingent on the pace of Phase 2 LNG Canada, Woodfibre, Cedar, and Ksi Lisims advancing through construction and FID. CER signals the next leg of upstream and midstream investment thesis rests on these projects reaching operations.",
+    "categories": [
+      "lng",
+      "gas",
+      "regulatory",
+      "pipeline"
+    ],
+    "keywords_matched": [
+      "LNG Canada",
+      "CER",
+      "Market Snapshot",
+      "LNG",
+      "Phase 2",
+      "Woodfibre",
+      "Ksi Lisims"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-03T13:48:12Z",
+    "approved": true,
+    "vn_commentary": "The CER is telling the market what the midstream and upstream guys I work with already know: the WCSB gas price deck, Montney drilling programs, and Coastal GasLink utilization all now depend on LNG Phase 2 and the Pacific coast projects hitting their construction milestones on schedule. For compliance planning that means the CSA Z276 workload, BCER Environmental Protection Notices (we've seen three on LNG Canada and Woodfibre in the last six weeks alone), and First Nation consultation files are going to keep stacking up for the next decade. If you're an upstream operator feeding one of these facilities, your emissions intensity, methane reporting, and venting plans are now export-market gating items — not just AER paperwork. Build that into your 2027 compliance budget."
   }
 ]
