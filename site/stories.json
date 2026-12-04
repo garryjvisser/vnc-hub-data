@@ -3419,5 +3419,152 @@
     "added_at": "2026-12-03T20:42:36Z",
     "approved": true,
     "vn_commentary": "The session structure tells you how AER is scoping the D011 rewrite — pipelines, single-well and multiwell batteries, and remediation-and-reclamation are being treated as four separate cost moves, not a single blended revision. That matters for how you build your comment submission under Bulletin 2026-44: if you have mixed asset classes, the sensitivity analysis needs to run per class because the direction of change may differ. If you missed the sessions (Nov 16, 24, 26 have all passed), the content I pass to clients is the same: track the draft D011, model your inventory against the new numbers, and if a specific asset class moves materially, put a written submission in before the AER closes the window."
+  },
+  {
+    "hash": "abef32c9ae197b93",
+    "title": "Carney releases climate action plan — concedes 2030/2035 targets won't be met, pitches 'major projects with lower emissions'",
+    "url": "https://globalnews.ca/news/11944679/carney-energy-strategy-emissions-video/",
+    "source": "Global News",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-04",
+    "excerpt": "Prime Minister Mark Carney unveiled the federal government's Climate Competitiveness action plan on December 4, acknowledging that Canada will not meet its 2030 and 2035 emissions targets. The plan pivots to a 'build major projects while cutting emissions' framing — doubling down on nation-building infrastructure, electricity grid expansion, CCUS, and industrial carbon pricing rather than production caps. Oil-and-gas sector emissions cap signals are being wound back.",
+    "categories": [
+      "carbon_climate",
+      "regulatory",
+      "oil",
+      "gas",
+      "power_electricity"
+    ],
+    "keywords_matched": [
+      "climate",
+      "carbon",
+      "emissions",
+      "major projects",
+      "federal"
+    ],
+    "score": 92,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-04T13:49:36Z",
+    "approved": true,
+    "vn_commentary": "This is the frame-shift our clients have been waiting for. Ottawa is formally conceding the 2030 target and replacing hard caps with a projects-plus-pricing model built around industrial carbon pricing (TIER, OBPS) and CCUS. For Alberta/BC operators, that means: oil-and-gas emissions cap pressure eases, TIER tightening via the Canada-Alberta MoU continues, and permitting pathways for major projects (LNG trains, pipelines, hydrogen, SMR, grid) get the policy tailwind. Watch for the detailed regulatory changes to follow — the cap repeal and CFR amendments are the ones to track for compliance programs."
+  },
+  {
+    "hash": "06b1a99a35ee81e3",
+    "title": "Bill C-39 (Building Canada Strong Act / Major Projects Act) clears House of Commons after closure",
+    "url": "https://energynow.ca/2026/12/carneys-major-projects-bill-c-39-clears-house-despite-heavy-criticism/",
+    "source": "EnergyNow / Canadian Press",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-03",
+    "excerpt": "After the Liberals invoked closure to limit debate, Bill C-39 — the Building Canada Strong Act, the federal major-projects fast-track legislation — passed third reading in the House of Commons on December 3 and heads to the Senate. The Conservatives withdrew support in the final stretch. C-39 creates a single-window 'national interest' project designation that can compress Impact Assessment Act, CER Act, Fisheries Act and Species at Risk Act reviews for projects on the Major Projects list.",
+    "categories": [
+      "regulatory",
+      "oil",
+      "gas",
+      "pipeline",
+      "lng",
+      "power_electricity"
+    ],
+    "keywords_matched": [
+      "major projects",
+      "federal",
+      "regulatory",
+      "impact assessment",
+      "CER"
+    ],
+    "score": 90,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-04T13:49:36Z",
+    "approved": true,
+    "vn_commentary": "This matters for every energy project heading into federal review. C-39 doesn't eliminate the Impact Assessment Act or CER review — it layers a cabinet-designated fast-track on top. For proponents, the practical question is whether your project gets on the list; if it does, expect condensed timelines but tighter upfront evidence requirements, Indigenous consultation documentation, and environmental mitigation plans. Senate passage is likely before the winter recess. Clients with LNG, pipeline, CCUS, or grid projects queued up should start positioning now — once the bill is through, the Major Projects Office will move fast on the first wave of designations."
+  },
+  {
+    "hash": "0ccea7689a613fdc",
+    "title": "Capital Power to be acquired by Apollo Funds and CPP Investments in C$14B all-cash deal",
+    "url": "https://energynow.ca/2026/12/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
+    "source": "EnergyNow / Capital Power",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-03",
+    "excerpt": "Edmonton-based Capital Power Corporation has agreed to be taken private by Apollo Global Management's funds and CPP Investments in an all-cash transaction valued at approximately C$14 billion (~US$9.8B). Capital Power is Alberta's largest independent power producer, with ~9.3 GW of generation across Canada and the U.S., and has been actively building Alberta data-centre and natural-gas partnerships (including the earlier $3B MOU with Apollo). Closing is subject to shareholder vote and Competition Bureau / Investment Canada Act review.",
+    "categories": [
+      "acquisitions_md",
+      "power_electricity",
+      "gas",
+      "data_centers",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "acquisition",
+      "merger",
+      "power",
+      "Alberta",
+      "data centre",
+      "Apollo",
+      "CPP Investments"
+    ],
+    "score": 97,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-04T13:49:36Z",
+    "approved": true,
+    "vn_commentary": "Biggest WCSB power-sector deal of the year. Capital Power going private under Apollo/CPP ownership consolidates the Alberta behind-the-meter data-centre play right as AESO's BYOG framework is taking shape — private capital can move faster on 1-3 GW hyperscale sites than a dividend-paying public utility. Three things to watch: (1) Investment Canada Act net-benefit review for a critical infrastructure asset held by foreign capital plus CPP (Canadian) alongside; (2) whether existing Capital Power PPAs, environmental approvals, and TIER compliance obligations transfer cleanly; (3) impact on the Genesee CCS project pipeline. For compliance and HSE programs: ownership change doesn't change your AEPEA, EPEA, or OHS obligations, but it usually means new reporting cadence and new EHS leadership within 90-180 days post-close."
+  },
+  {
+    "hash": "b04aded988a7e269",
+    "title": "Baytex Energy sells non-core Viking assets at Forgan and Plato (AB/SK)",
+    "url": "https://energynow.ca/2026/12/baytex-announces-sale-of-non-core-viking-assets/",
+    "source": "EnergyNow / Baytex Energy",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-04",
+    "excerpt": "Baytex Energy Corp. announced the sale of its non-core heavy oil Viking assets at the Forgan and Plato fields (straddling the Alberta-Saskatchewan border). The divestiture continues Baytex's post-Eagle Ford portfolio rationalization and pivot toward higher-return Canadian core assets. Terms, buyer, and wellbore count were disclosed in the company's release.",
+    "categories": [
+      "acquisitions_md",
+      "oil",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "divestiture",
+      "sale",
+      "assets",
+      "Alberta",
+      "Saskatchewan",
+      "Viking"
+    ],
+    "score": 72,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-04T13:49:36Z",
+    "approved": true,
+    "vn_commentary": "Standard portfolio clean-up by Baytex — worth noting because Viking packages change hands often and the wellbores carry AER / Sask ER&R liability baggage. For buyers, the compliance diligence is in the suspended/inactive count, Directive 013 well-test currency, and any EPEA/AEPEA notices on-file. The Forgan area has shallow heavy-oil wells with legacy casing-vent issues — expect LLR/LCA reviews on both sides of the border. If a client is picking up these packages, line up abandonment cost estimates against Directive 011 and Saskatchewan's financial security tables before signing."
+  },
+  {
+    "hash": "0647fd4e96300fbe",
+    "title": "Cenovus closes C$5.7B acquisition of Athabasca Oil Corporation",
+    "url": "https://energynow.ca/2026/12/cenovus-announces-closing-of-athabasca-oil-acquisition/",
+    "source": "EnergyNow / Cenovus Energy",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-03",
+    "excerpt": "Cenovus Energy Inc. closed its previously announced acquisition of Athabasca Oil Corporation on December 3, 2026. Athabasca shareholders received cash and Cenovus share consideration in a transaction valued at approximately C$5.7 billion. Athabasca's Leismer and Hangingstone SAGD operations now sit inside Cenovus's thermal portfolio, and the Duvernay light oil position moves over as well. Follows the October 5 definitive agreement, November 27 shareholder vote (98.84% in favour), and December 1 final court order.",
+    "categories": [
+      "acquisitions_md",
+      "oil",
+      "regulatory",
+      "llr_aro"
+    ],
+    "keywords_matched": [
+      "acquisition",
+      "closing",
+      "oil sands",
+      "SAGD",
+      "Alberta",
+      "consolidation"
+    ],
+    "score": 90,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-04T13:49:36Z",
+    "approved": true,
+    "vn_commentary": "Second major oil-sands consolidation Cenovus has closed in just over a year — MEG in 2025 and now Athabasca. The regulatory handover is where our clients need to pay attention: AER licence transfers for Leismer, Hangingstone and the Duvernay wells will clear through OneStop over the next 60-90 days, and OWA/LLR liability contributions rebase under the new licensee. If you hold Pathways Alliance partner interests or supply contracts into Athabasca's assets, expect contract novation requests. For HSE programs at the acquired sites: Cenovus will push its HSE-MS onto the acquired workforce — the usual 6-12 month harmonization window where hazard reporting, PTW, and MOC systems get aligned. Worker experience matters here; keep an eye on near-miss rates through the transition."
   }
 ]
