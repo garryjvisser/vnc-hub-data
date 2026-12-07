@@ -1,5 +1,36 @@
 [
   {
+    "hash": "9f3daf07f84ccff8",
+    "title": "AER Directive 011 revisions — pipelines pulled into Alberta's estimated liability framework for the first time; feedback window open",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-44",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-10-29",
+    "excerpt": "On August 31, 2026, the AER published an updated Directive 011 that brought pipeline networks into the estimated liability framework for the first time, calculated by segment length, location, diameter and status. On October 29, 2026, the AER opened a new feedback round on further proposed revisions (Bulletin 2026-44) that would separate well reclamation costs by individual closure phase instead of a pooled estimate, with information sessions scheduled (Bulletin 2026-43). The window to influence the formulas is open now before the revised numbers land in OneStop.",
+    "categories": [
+      "regulatory",
+      "oil",
+      "gas",
+      "pipeline",
+      "liability_management"
+    ],
+    "keywords_matched": [
+      "Directive 011",
+      "estimated liability",
+      "pipeline liability",
+      "LMR",
+      "licensee life-cycle",
+      "AER bulletin",
+      "OneStop"
+    ],
+    "score": 88,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-07T17:29:27Z",
+    "approved": true,
+    "vn_commentary": "Pipelines just got pulled into Alberta's liability math. In August, Directive 011's updated edition brought pipeline networks into the estimated liability framework for the first time. The AER then opened a new feedback round on further revisions — this one would break well reclamation costs apart by individual closure phase instead of a pooled estimate. For licensees with real pipeline footprint, your deemed liability is being recalculated using segment length, location, diameter and status. For everyone else, the phase-by-phase breakout changes how the closure math lands. The feedback window is open. Information sessions are scheduled. The time to speak up is now — not when the revised numbers show up in OneStop and your LMR shifts underneath you. Every cycle I watch producers go quiet during the feedback period, then scramble when the directive lands. This one is still live. If the math matters to your licence portfolio, engage. Happy to walk through what it means for yours."
+  },
+  {
     "hash": "045e27414d3b77c0",
     "title": "AER Bulletin 2026-46 — Licensees with unpaid municipal property taxes face new licence/transfer hurdle (Directives 056, 089, 090)",
     "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-46",
