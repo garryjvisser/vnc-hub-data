@@ -3566,5 +3566,114 @@
     "added_at": "2026-12-04T13:49:36Z",
     "approved": true,
     "vn_commentary": "Second major oil-sands consolidation Cenovus has closed in just over a year — MEG in 2025 and now Athabasca. The regulatory handover is where our clients need to pay attention: AER licence transfers for Leismer, Hangingstone and the Duvernay wells will clear through OneStop over the next 60-90 days, and OWA/LLR liability contributions rebase under the new licensee. If you hold Pathways Alliance partner interests or supply contracts into Athabasca's assets, expect contract novation requests. For HSE programs at the acquired sites: Cenovus will push its HSE-MS onto the acquired workforce — the usual 6-12 month harmonization window where hazard reporting, PTW, and MOC systems get aligned. Worker experience matters here; keep an eye on near-miss rates through the transition."
+  },
+  {
+    "hash": "134ee0eb686919d1",
+    "title": "BP Canada transfers remaining oil sands rights to Burgess Canadian Resources — ends decades-long Canadian oil sands presence",
+    "url": "https://boereport.com/2026/12/04/bp-canada-transfers-remaining-oil-sands-rights-to-canadian-company/",
+    "source": "BOE Report",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-04",
+    "excerpt": "Mineral rights transfer data flagged by StackDX Intel show BP Canada moving its remaining oil sands mineral rights — tied to the undeveloped Terre de Grace project about 60 km northwest of Fort McMurray — to Burgess Canadian Resources. Combined with BP's 2022 Sunrise sale to Cenovus, this appears to mark BP's complete exit from Canadian oil sands.",
+    "categories": [
+      "oil",
+      "acquisitions_md"
+    ],
+    "keywords_matched": [
+      "oil sands",
+      "BP exit",
+      "Terre de Grace",
+      "mineral rights transfer",
+      "Fort McMurray"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-07T13:50:31Z",
+    "approved": true,
+    "vn_commentary": "BP's quiet handoff of Terre de Grace closes out a two-decade retreat from Canadian oil sands. The Burgess transfer is mineral-rights only — undeveloped greenfield acreage that never reached FID — but it's a reminder that AER liability sits with the current licensee of record, not the mineral-rights holder. For operators holding stranded or partially-held oil sands leases, the compliance question is who actually carries the Directive 088 obligations when assets change hands in these kinds of quiet transfers. Watch how AER scores the LMR impact when the paperwork catches up."
+  },
+  {
+    "hash": "6b2b205cf242c14a",
+    "title": "Blackstone-backed Western LNG in talks with Ottawa on federal credit backstop for Prince Rupert Gas Transmission pipeline (Ksi Lisims feed)",
+    "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop/",
+    "source": "Energy Connects (Bloomberg)",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-05",
+    "excerpt": "Ottawa is in talks with Western LNG and Indigenous partners on a financial package — including federal loan guarantees — for the Prince Rupert Gas Transmission pipeline that would feed Ksi Lisims LNG in northwest BC. No final decisions yet. Prior cost estimates for the pipeline alone run at least C$10 billion; Western LNG has publicly targeted year-end 2026 for a final investment decision on the LNG facility.",
+    "categories": [
+      "lng",
+      "pipeline",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Ksi Lisims",
+      "Western LNG",
+      "Prince Rupert Gas Transmission",
+      "federal loan guarantee",
+      "FID",
+      "Blackstone"
+    ],
+    "score": 85,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-07T13:50:31Z",
+    "approved": true,
+    "vn_commentary": "A federal loan guarantee for Prince Rupert Gas Transmission would be the clearest signal yet that Ottawa is willing to backstop west coast LNG with public credit — not just regulatory fast-tracking under Bill C-39. The timing tells you everything: Western LNG has guided year-end FID, and a federal backstop is what closes the financing gap that private capital alone hasn't bridged. For upstream producers, this tightens the planning window on gas supply commitments into that corridor. For compliance teams, a federally-backed pipeline means the full Impact Assessment Act scrutiny, CSA Z276 LNG facility build, CER jurisdictional reach and First Nations consultation thresholds all get sharper review from day one."
+  },
+  {
+    "hash": "03dc1777b8b6dff3",
+    "title": "Carlyle-backed Avenrock Energy agrees to acquire Artis Exploration for ~C$800M — would create Alberta's largest private Duvernay operator",
+    "url": "https://boereport.com/2026/12/07/carlyle-backed-avenrock-to-buy-canadas-artis-exploration-sources-say/",
+    "source": "BOE Report (Reuters)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-07",
+    "excerpt": "Reuters sources report Carlyle-backed Avenrock Energy has agreed to buy Artis Exploration for about C$800 million (US$562M). This is Carlyle's third Canadian energy acquisition in 12 months. Combined output would run ~40,000 boe/d — mostly light oil and liquids — making the combined company the largest private operator in Alberta's Duvernay fairway. Neither company responded to comment requests.",
+    "categories": [
+      "oil",
+      "gas",
+      "acquisitions_md"
+    ],
+    "keywords_matched": [
+      "Avenrock Energy",
+      "Artis Exploration",
+      "Carlyle",
+      "Duvernay",
+      "private equity M&A",
+      "light oil"
+    ],
+    "score": 92,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-07T13:50:31Z",
+    "approved": true,
+    "vn_commentary": "This is Carlyle's third Canadian oil and gas buy in a year, and the combined Avenrock would top private Duvernay volumes. The pattern is impossible to miss: private capital is quietly rolling up mid-sized liquids-rich positions while the public market stays flat. For HSE and compliance teams at Artis, the integration workstream is heavy — AER licence transfers under Directive 067 and Directive 088, LMR re-scoring on the combined book, surface rights continuity notices to landowners, D20 and D56 well file reconciliation, and a full HSE management system alignment. Private operators carry exactly the same AER reporting obligations as public ones; what they don't carry is the analyst and investor discipline on disclosure, so internal governance has to do the work instead."
+  },
+  {
+    "hash": "e11e6fb67f9ade86",
+    "title": "Saskatchewan December Crown oil and gas public offering raises $19.8M — Kindersley and southeast SK lead bidding",
+    "url": "https://meridiansource.ca/2026/12/06/sask-oil-and-gas-sale-nets-nearly-20m-in-december/",
+    "source": "Meridian Source",
+    "jurisdiction": "Saskatchewan",
+    "published_at": "2026-12-04",
+    "excerpt": "Saskatchewan's December Crown oil and gas public offering generated approximately $19.8 million in revenue. Kindersley and southeast Saskatchewan accounted for the bulk of bidding activity — consistent with where drilling activity has concentrated through 2026. Fiscal-year-to-date totals now exceed last year's full annual total.",
+    "categories": [
+      "oil",
+      "gas",
+      "land_management"
+    ],
+    "keywords_matched": [
+      "Saskatchewan Crown land sale",
+      "oil and gas public offering",
+      "Kindersley",
+      "southeast Saskatchewan",
+      "exploration licence"
+    ],
+    "score": 62,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-07T13:50:31Z",
+    "approved": true,
+    "vn_commentary": "$19.8M is a middling number for a December offering — well below 2024's $114M and 2025's $75M — but the geographic story is what matters: Kindersley and southeast SK are where the bid competition sits, which tells you where producers are actually planning 2027 development. Frontier exploration is not getting bid. For operators scoping new SK plays, the Ministry of Energy and Resources' amended Directive S-20 financial security framework is the file to watch alongside any new licence picks; posted land without a financial assurance plan isn't an asset, it's a liability."
   }
 ]
