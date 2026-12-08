@@ -3706,5 +3706,94 @@
     "added_at": "2026-12-07T13:50:31Z",
     "approved": true,
     "vn_commentary": "$19.8M is a middling number for a December offering — well below 2024's $114M and 2025's $75M — but the geographic story is what matters: Kindersley and southeast SK are where the bid competition sits, which tells you where producers are actually planning 2027 development. Frontier exploration is not getting bid. For operators scoping new SK plays, the Ministry of Energy and Resources' amended Directive S-20 financial security framework is the file to watch alongside any new licence picks; posted land without a financial assurance plan isn't an asset, it's a liability."
+  },
+  {
+    "hash": "ea5c9dc0556cdf2e",
+    "title": "Ovintiv to acquire CSV Midstream Solutions for C$1.7B — Montney gas processing consolidation",
+    "url": "https://boereport.com/2026/12/07/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp/",
+    "source": "BOE Report (CNW / Ovintiv)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-07",
+    "excerpt": "Ovintiv and Northleaf Capital Partners announced an all-cash agreement for Ovintiv to acquire CSV Midstream Solutions Corp. for approximately US$1.2B (C$1.7B). The deal covers Ovintiv's ownership and operatorship interest in five natural gas processing facilities and one compression facility — about 650 MMcf/d of gross gas processing and 50,000 bbl/d of liquids capacity — serving the Alberta oil window Montney. Ovintiv already runs about 70% of throughput on the CSV system; closing is expected in Q1 2027 subject to Competition Act approval.",
+    "categories": [
+      "gas",
+      "pipeline",
+      "acquisitions_md",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Ovintiv",
+      "CSV Midstream",
+      "acquisition",
+      "Montney",
+      "gas processing",
+      "Competition Act"
+    ],
+    "score": 92,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-08T13:47:36Z",
+    "approved": true,
+    "vn_commentary": "A $1.7B operator-eats-midstream deal in the Montney is a clear signal: the big Montney shippers are done tolerating third-party midstream economics when they can own the plants. Ovintiv is projecting 30-point IRR uplift on 800+ well locations and about $170M a year in operating cash flow — numbers that only make sense when you control runtime, maintenance and outage timing yourself. For third-party shippers on the CSV system, watch for change-of-control consent triggers in your processing agreements; Ovintiv's release flags that risk without committing to anything on tariffs. For the midstream sector, this is consolidation pressure that will push more plant-level M&A through 2027 — and the Competition Bureau will have to decide whether operator ownership of a gas processing hub where the acquirer is already 70% of throughput creates a market concentration issue worth challenging."
+  },
+  {
+    "hash": "2b5af9c69d9deb63",
+    "title": "AltaGas / Vopak take FID on REEF Optimization II — $500M adds 65,000 bbl/d LPG export at Ridley Island",
+    "url": "https://boereport.com/2026/12/08/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive-fid-on-reef-optimization-ii/",
+    "source": "BOE Report (CNW / AltaGas)",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-08",
+    "excerpt": "AltaGas and Vopak reached a positive Final Investment Decision on REEF Optimization II, adding 65,000 bbl/d of incremental LPG export capacity to the Ridley Island Energy Export Facility complex using existing REEF Phase I infrastructure. Gross capital cost is approximately $500M (about $250M net to AltaGas), supported by long-term commercial contracts, with in-service targeted for early 2030. Once operational, AltaGas will hold over 300,000 bbl/d of LPG export capacity from the North American west coast.",
+    "categories": [
+      "gas",
+      "lng",
+      "pipeline",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "AltaGas",
+      "REEF",
+      "Vopak",
+      "LPG export",
+      "Ridley Island",
+      "FID"
+    ],
+    "score": 85,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-08T13:47:36Z",
+    "approved": true,
+    "vn_commentary": "West-coast energy export capacity keeps climbing. REEF Optimization II is a $500M FID on infrastructure that's already permitted and built — AltaGas is squeezing an extra 65,000 bbl/d out of the Ridley Island footprint with added storage, compression and ten double-sided rail offload stations rather than greenfield permitting. For Western Canadian producers, this is another long-dated take-away commitment that tightens the producer-to-tidewater LPG value chain through 2030. Watch what this does to propane and butane basis differentials in Alberta and northeast BC as that capacity ramps; it should pull more NGL molecules west and away from the US Gulf Coast. REEF Phase I is in-service Q1 2027 and Optimization I by H2 2027 — a stacked ramp that will demand coordinated rail and pipeline scheduling with CN and PBR."
+  },
+  {
+    "hash": "cbd684897e12bc9d",
+    "title": "Cardinal Energy sanctions 76 km Saskatchewan thermal oil pipeline — SK Oil Infrastructure Investment Program royalty credits",
+    "url": "https://boereport.com/2026/12/08/cardinal-energy-ltd-announces-expanded-2026-budget-sanctioning-of-regional-thermal-oil-sales-pipeline-monthly-dividend-for-december/",
+    "source": "BOE Report (Newsfile / Cardinal Energy)",
+    "jurisdiction": "Saskatchewan",
+    "published_at": "2026-12-08",
+    "excerpt": "Cardinal Energy sanctioned a $70M, 76 km regional thermal sales oil pipeline connecting SAGD projects in its Saskatchewan thermal fairway around Kindersley / RM of Grandview. Capacity is 40,000 bbl/d of raw crude (50,000 bbl/d blended), with construction starting late 2026 and in-service Q4 2027 to match the Reford 2 ramp. The pipeline is currently being licensed and is conditionally approved under Saskatchewan's Oil Infrastructure Investment Program, which gives 20% royalty and freehold production tax credits on eligible project costs claimed over three years.",
+    "categories": [
+      "oil",
+      "pipeline",
+      "regulatory",
+      "llr_aro",
+      "tax_finance"
+    ],
+    "keywords_matched": [
+      "Cardinal Energy",
+      "Saskatchewan",
+      "thermal",
+      "pipeline",
+      "SAGD",
+      "Oil Infrastructure Investment Program",
+      "royalty credit"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-08T13:47:36Z",
+    "approved": true,
+    "vn_commentary": "Two things worth flagging on this one. First, Saskatchewan's Oil Infrastructure Investment Program is doing what it was designed to do — pulling private midstream capital into thermal takeaway at Kindersley by covering 20% of eligible project cost through royalty and production tax credits. That's a Saskatchewan edge Alberta operators should be watching: SK is treating pipeline infrastructure as a thermal-enablement subsidy, not just a regulatory file. Second, Cardinal's disclosure that it plans about $20M in ARO spending — more than double what the regulator requires — is the kind of discretionary liability work that keeps you on the right side of SK's directives and stops bad surprises when you're pushing into a third SAGD project at Kelfield. The pipeline itself is still in licensing, so operators whose gathering touches this corridor should get in early on SK PNG consultation."
   }
 ]
