@@ -60,12 +60,25 @@ jobs:
       - name: Commit post-state if changed
         if: github.event.inputs.dry_run != 'true'
         run: |
-          if [[ -n "$(git status --porcelain .github/last_post_state.json)" ]]; then
-            git config user.name "VNC Social Cross-Post"
-            git config user.email "social-crosspost@vantagenorth.ca"
-            git add .github/last_post_state.json
-            git commit -m "Record cross-post state [skip ci]"
-            git push
-          else
+          if [[ -z "$(git status --porcelain .github/last_post_state.json)" ]]; then
             echo "No state change to commit."
+            exit 0
           fi
+          git config user.name "VNC Social Cross-Post"
+          git config user.email "social-crosspost@vantagenorth.ca"
+          git add .github/last_post_state.json
+          git commit -m "Record cross-post state [skip ci]"
+          # Push with retries — hub-build may push concurrently and win the race.
+          # Rebase onto latest main between attempts, replay our state commit on top.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "Pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push attempt $attempt rejected; rebasing onto origin/main."
+            git pull --rebase origin main
+            sleep $((attempt * 2))
+          done
+          echo "Push still failing after retries — state file not recorded, but social posts already went out."
+          # Exit 0: social posts succeeded, state-file sync failure should not flag the run as failed.
+          exit 0
