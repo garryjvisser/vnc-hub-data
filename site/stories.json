@@ -3825,5 +3825,32 @@
     "added_at": "2026-12-09T13:48:06Z",
     "approved": true,
     "vn_commentary": "Worth reading the government release alongside the Cardinal announcement — the operator and the province are telling two halves of the same story, and the compliance implications only come out when you put them together. OIIP is a 20% transferable credit on eligible pipeline costs, claimed over three years, and it's conditional — the pipeline still has to get licensed, built on time, and deliver the capacity the project was approved on. If it slips, the credits can slip with it. For operators looking at OIIP, the Cardinal file is the template: SAGD production ramp up front, new pipeline sized to it, routed to connect your own facilities, and claimed as 'significantly increases provincial pipeline capacity.' The program metric that caught my eye is 80,000 bpd of added takeaway from $170M of program spend since 2020 — that's cheap capacity by any benchmark, and a signal the province is serious about hitting 600,000 bpd by 2030. The practical read for compliance teams: if you've got a project that could qualify, build the OIIP eligibility file in parallel with your Sask ER licensing package, not after. The two reviews touch different parts of the ministry and they're easier to align before you start cutting pipe."
+  },
+  {
+    "hash": "024d08901afe7b75",
+    "title": "BCER updates Noise Control Best Practices Guideline (TU 2026-22)",
+    "url": "https://www.bc-er.ca/news/updates-to-noise-control-best-practices-guideline-tu-2026-22/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-09",
+    "excerpt": "The BC Energy Regulator issued Technical Update 2026-22 on December 9, revising the Noise Control Best Practices Guideline that sits under the Oil and Gas Operations Manual and supports permittee noise assessments for oil, gas, and other BCER-regulated facilities. The previous edition dated from 2021 (IndB 2021-24), so this is the first substantive refresh of the noise guidance in roughly five years.",
+    "categories": [
+      "regulatory",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "BCER",
+      "TU 2026-22",
+      "noise control",
+      "best practices",
+      "guideline",
+      "technical update"
+    ],
+    "score": 68,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-10T13:47:39Z",
+    "approved": true,
+    "vn_commentary": "BCER's Noise Control Best Practices Guideline hadn't been refreshed since 2021 - this update lands in the middle of the AMS consolidation push and a heavy winter permitting cycle. For Montney and northeast BC operators, noise assessments feed directly into well, facility and compressor station permit applications, consultation records, and Section 10 nuisance complaints from landowners and First Nations. If you're submitting into AMS this month, pull the revised guideline before your acoustic consultant finalizes noise impact assessments - default assumptions, measurement methods, or receptor criteria may have shifted since 2021. Run a gap check against the IndB 2021-24 version you're currently using, update your assessment templates, and check whether compressor retrofit or expansion applications already in the queue need to be refreshed before approval."
   }
 ]
