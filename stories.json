@@ -3852,5 +3852,62 @@
     "added_at": "2026-12-10T13:47:39Z",
     "approved": true,
     "vn_commentary": "BCER's Noise Control Best Practices Guideline hadn't been refreshed since 2021 - this update lands in the middle of the AMS consolidation push and a heavy winter permitting cycle. For Montney and northeast BC operators, noise assessments feed directly into well, facility and compressor station permit applications, consultation records, and Section 10 nuisance complaints from landowners and First Nations. If you're submitting into AMS this month, pull the revised guideline before your acoustic consultant finalizes noise impact assessments - default assumptions, measurement methods, or receptor criteria may have shifted since 2021. Run a gap check against the IndB 2021-24 version you're currently using, update your assessment templates, and check whether compressor retrofit or expansion applications already in the queue need to be refreshed before approval."
+  },
+  {
+    "hash": "1617453d3ecc387b",
+    "title": "AER Bulletin 2026-47 — new Draft Liability Assessment Report now available in OneStop for licensee review",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-47",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-10",
+    "excerpt": "The AER has posted a new Draft Liability Assessment Report in OneStop so licensees can preview how their inventories will be assessed under the revised Directive 011 framework. This lands on the heels of Bulletin 2026-44 (Oct 29) calling for feedback on D011 revisions and Bulletin 2026-35 (Aug 31) releasing the new D011 edition. Licensees are expected to review their draft report and flag inventory discrepancies before the numbers feed the live LMR calculation.",
+    "categories": [
+      "oil",
+      "gas",
+      "regulatory",
+      "llr_aro"
+    ],
+    "keywords_matched": [
+      "AER",
+      "Directive 011",
+      "Liability Assessment",
+      "OneStop",
+      "LMR"
+    ],
+    "score": 90,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-11T13:47:33Z",
+    "approved": true,
+    "vn_commentary": "Every operator holding AER licences needs to pull their draft report out of OneStop this week and check it line by line — this is the number that will drive your next LMR score and your deemed liability under the revised D011. I've seen too many licensees ignore the preview window and then scramble when the live calc comes in off the draft they never reviewed. Common errors we catch: pipeline segments missing from the inventory (D011 now pulls pipelines into the estimate per the October revisions), facility status mismatches between OneStop and PETRINEX, and wells that have been downhole-abandoned but still show as suspended in the AER's records. Fix the data upstream now; it's a lot cheaper than filing an appeal after your LMR rating drops. If you need a second set of eyes on the draft before you push it back to the AER, that's exactly the kind of compliance review we do."
+  },
+  {
+    "hash": "17d2f4225f3fdaa2",
+    "title": "AESO 2026 Long-Term Outlook — data centres drive Alberta peak to 22.4 GW by 2050, gas carries the build",
+    "url": "https://pv-magazine.com/2026/12/09/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050",
+    "source": "pv magazine / AESO",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-09",
+    "excerpt": "AESO's just-released 2026 Long-Term Outlook pegs data-centre load at 4 GW by 2032 and 5 GW by 2050 in the reference case, lifting annual demand to 153.7 TWh and peak to 22.4 GW. Gas-fired generation does most of the heavy lifting under the current BYOG framework, with reference-case 2050 additions of 8 GW wind, 3 GW solar and 2.9 GW storage. A High Demand scenario pushes data centres to 6 GW and the gas fleet to 23.7 GW, while a Diversified Supply scenario adds 3 GW of nuclear across 2040-2050 and a 1 GW BC intertie expansion.",
+    "categories": [
+      "power_electricity",
+      "data_centers",
+      "gas",
+      "regulatory",
+      "carbon_climate"
+    ],
+    "keywords_matched": [
+      "AESO",
+      "Long-Term Outlook",
+      "data centres",
+      "BYOG",
+      "Alberta grid"
+    ],
+    "score": 88,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-11T13:47:33Z",
+    "approved": true,
+    "vn_commentary": "This is the number that matters: AESO is planning an Alberta grid where data centres become one in four kilowatt-hours by 2050, and the base case is gas. For anyone in the gas supply chain — producers, midstream, pipeline — that's a 25-year demand signal the pipeline bill crowd has been waiting for. For operators chasing BYOG approvals on hyperscaler sites, the AESO report is now the planning document the AUC and AER will be referencing when your application lands. Two practical takeaways. First, the environmental and air-quality permitting path for new gas gen at data-centre sites is going to get busier — EPEA approvals, AER facility licences, and Part 10 of the OHS Code for high-voltage work all need to be on your gate chart early. Second, the Diversified Supply scenario puts nuclear on the table for the first time; if you're in HSE consulting, start reading up on CNSC licensing because that work is coming to Alberta sooner than most of us thought."
   }
 ]
