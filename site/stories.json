@@ -3909,5 +3909,90 @@
     "added_at": "2026-12-11T13:47:33Z",
     "approved": true,
     "vn_commentary": "This is the number that matters: AESO is planning an Alberta grid where data centres become one in four kilowatt-hours by 2050, and the base case is gas. For anyone in the gas supply chain — producers, midstream, pipeline — that's a 25-year demand signal the pipeline bill crowd has been waiting for. For operators chasing BYOG approvals on hyperscaler sites, the AESO report is now the planning document the AUC and AER will be referencing when your application lands. Two practical takeaways. First, the environmental and air-quality permitting path for new gas gen at data-centre sites is going to get busier — EPEA approvals, AER facility licences, and Part 10 of the OHS Code for high-voltage work all need to be on your gate chart early. Second, the Diversified Supply scenario puts nuclear on the table for the first time; if you're in HSE consulting, start reading up on CNSC licensing because that work is coming to Alberta sooner than most of us thought."
+  },
+  {
+    "hash": "9e7bc1a4ed69f5ec",
+    "title": "B.C. unveils new oil and gas royalty framework effective Jan 1, 2027 — three-tier price-sensitive system replaces deep well royalty credits",
+    "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179",
+    "source": "BC Government News",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-11",
+    "excerpt": "The BC Ministry of Energy, Mines and Petroleum Resources formally unveiled the long-awaited new oil and gas royalty framework taking effect January 1, 2027. The system scraps the deep well royalty credit program (which had accumulated roughly $3B in unused credits) and introduces a three-tier price-sensitive structure: a base 5% royalty on all production, rising to higher tiers as WTI/benchmark gas prices climb, with the top tier intended to capture more revenue when prices spike. The province frames it as aligning BC more closely with Alberta's post-MRF royalty regime while preserving an upfront discounted rate for new wells during cost-recovery, and it caps the transition period that started under the 2022 announcement.",
+    "categories": [
+      "oil",
+      "gas",
+      "regulatory",
+      "tax_finance"
+    ],
+    "keywords_matched": [
+      "royalty framework",
+      "deep well credits",
+      "price-sensitive",
+      "British Columbia",
+      "oil and gas"
+    ],
+    "score": 95,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-14T13:48:00Z",
+    "approved": true,
+    "vn_commentary": "This is the biggest fiscal change BC gas producers have faced in a decade, and it lands with less than three weeks to implementation. Every Montney and NEBC producer needs to re-model their 2027 corporate plan against the three tiers before the holidays — the deep well credit disappearance alone changes payout economics on a lot of marginal wells, and the price-sensitive upper tier will clip the upside on the gas strip BC producers have been underwriting against. Watch the netback math on dry gas versus liquids-rich Montney carefully; the tier design taxes revenue, not margin, so low-netback dry gas takes the heaviest hit proportionally. Operationally, the new rates will show up in your January royalty filings and your deemed security calculations under BCER's Permittee Capability Assessment — stay ahead of that, because the first few months of the new framework will see Finance and BCER both catching up on what the numbers actually mean. If you've been sitting on deferred credits under the old system, get a written confirmation from Finance on how they transition before you book them in your 2027 opening balance."
+  },
+  {
+    "hash": "812538a8abe64008",
+    "title": "Northwest Territories files formal dispute against Alberta over oil sands tailings release guidelines — accuses Alberta of violating bilateral water management agreement",
+    "url": "https://cklbradio.com/2026/12/11/gnwt-accuses-alberta-of-violating-bilateral-water-management-agreement/",
+    "source": "CKLB Radio (Northwest Territories)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-11",
+    "excerpt": "The Government of the Northwest Territories has filed a formal dispute against Alberta under the 2015 Mackenzie River Basin Transboundary Waters Master Agreement, alleging that Alberta failed to meaningfully consult downstream governments before finalizing guidelines that would allow treated oil sands tailings water to be released into the Athabasca River watershed. NWT ECC Minister Jay Macdonald says Alberta has not engaged with the Bilateral Management Committee as required and is proceeding unilaterally on water quality standards that will flow downstream into the Mackenzie system. The dispute comes days after both Ottawa and Alberta declined to subject Suncor's proposed Fort Hills water treatment and release project to a full federal impact assessment.",
+    "categories": [
+      "oil",
+      "environmental",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Northwest Territories",
+      "Alberta",
+      "oil sands tailings",
+      "Athabasca River",
+      "bilateral water management",
+      "transboundary"
+    ],
+    "score": 88,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-14T13:48:00Z",
+    "approved": true,
+    "vn_commentary": "Oil sands operators planning any treated-water release program need to understand this dispute is going to reshape the approval pathway, whether or not the formal process goes anywhere. The NWT invoking the transboundary agreement means every subsequent tailings-water release proposal will land with a provincial-federal jurisdictional overlay that Alberta Environment and the AER have historically been able to manage inside the province. Expect delays and additional consultation triggers on any application that touches the Athabasca or Peace drainage, and expect the Indigenous governments downstream — both in Alberta and the NWT — to point to this dispute as precedent for meaningful consultation before a water licence is issued. Suncor is the first test case; Imperial's Kearl tailings releases will be next on the list. If you're sitting on tailings volumes you were planning to treat and release in the next 24 months, now is the time to get your consultation record airtight and your water quality modeling peer-reviewed. The regulatory bar just moved, even if the paper framework hasn't."
+  },
+  {
+    "hash": "17852a65558593f8",
+    "title": "First Nations dispute Ksi Lisims LNG's \"First Nations-led\" branding ahead of looming FID — Nisga'a governance challenged by hereditary chiefs",
+    "url": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/14/theyre-selling-it-as-a-first-nations-led-lng-project-first-nations-disagree/",
+    "source": "BNN Bloomberg",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-14",
+    "excerpt": "As Ksi Lisims LNG approaches a potential early-2027 FID, BNN Bloomberg reports that hereditary chiefs, Gitanyow and other Nation members are pushing back on the project's framing as a \"First Nations-led\" development. The Nisga'a Lisims Government is one of three owners (alongside Rockies LNG and Western LNG), but the piece highlights internal governance disputes, a separate claim from Lax Kw'alaams around a floating terminal design that was previously withdrawn, and renewed opposition from Gitanyow hereditary chiefs who say they were not consulted on either the terminal or the PRGT pipeline that would feed it. It arrives as the CER's Nisga'a Lisims-held export licence and Impact Assessment Agency's amended environmental assessment move toward final steps.",
+    "categories": [
+      "lng",
+      "gas",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Ksi Lisims LNG",
+      "First Nations",
+      "Nisga'a",
+      "Gitanyow",
+      "Lax Kw'alaams",
+      "PRGT",
+      "FID"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-14T13:48:00Z",
+    "approved": true,
+    "vn_commentary": "This is a consultation-adequacy story more than an LNG-market story, and it matters for every project sponsor working the North Coast file. Ksi Lisims has been the model that sponsors and governments point to when they talk about Indigenous-led critical minerals and LNG development, but \"Indigenous-led\" has to survive a hard look from the Nations themselves and from the courts. Hereditary vs. elected consultation remains the hinge point that has broken projects before (Coastal GasLink itself, earlier Northern Gateway) and Gitanyow opposition on the PRGT corridor is a familiar flag for anyone who's worked that right of way. The practical takeaway for operators and sponsors: the fact that one Nation has signed a benefits agreement does not insulate your project from Charter-grounded consultation claims from adjacent Nations or from hereditary governance where elected structures were created by the Indian Act. Build your consultation record on the assumption that it will be litigated, and don't rely on a sponsor's press materials to tell you where your consultation duty actually runs."
   }
 ]
