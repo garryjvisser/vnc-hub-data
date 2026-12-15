@@ -3994,5 +3994,59 @@
     "added_at": "2026-12-14T13:48:00Z",
     "approved": true,
     "vn_commentary": "This is a consultation-adequacy story more than an LNG-market story, and it matters for every project sponsor working the North Coast file. Ksi Lisims has been the model that sponsors and governments point to when they talk about Indigenous-led critical minerals and LNG development, but \"Indigenous-led\" has to survive a hard look from the Nations themselves and from the courts. Hereditary vs. elected consultation remains the hinge point that has broken projects before (Coastal GasLink itself, earlier Northern Gateway) and Gitanyow opposition on the PRGT corridor is a familiar flag for anyone who's worked that right of way. The practical takeaway for operators and sponsors: the fact that one Nation has signed a benefits agreement does not insulate your project from Charter-grounded consultation claims from adjacent Nations or from hereditary governance where elected structures were created by the Indian Act. Build your consultation record on the assumption that it will be litigated, and don't rely on a sponsor's press materials to tell you where your consultation duty actually runs."
+  },
+  {
+    "hash": "5e3b4b16b2ac100b",
+    "title": "AER issues administrative penalty to Prairie Mines & Royalty ULC — Alberta coal operator with prior enforcement history",
+    "url": "https://www.aer.ca/about-aer/media-centre/announcements/announcement-december-11-2026",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-11",
+    "excerpt": "The AER has issued an administrative penalty to Prairie Mines & Royalty ULC, the Alberta coal operator formerly owned by Westmoreland Coal and now controlled by Australian coal interests. Prairie Mines & Royalty has a long enforcement file — including the $4.5M Obed Mountain 2013 tailings-spill conviction, 2017 Coal Conservation Act charges, a 2025 Smoky River wastewater penalty, and a May 2026 AER order (202605-001).",
+    "categories": [
+      "regulatory",
+      "environmental",
+      "safety"
+    ],
+    "keywords_matched": [
+      "AER",
+      "administrative penalty",
+      "coal",
+      "Prairie Mines",
+      "enforcement"
+    ],
+    "score": 82,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-15T13:49:31Z",
+    "approved": true,
+    "vn_commentary": "This is the kind of file every coal and energy operator should pull up and read twice. Prairie Mines has been in the AER's enforcement docket for the better part of a decade — Obed in 2013, Coal Conservation Act charges in 2017, Smoky River wastewater in 2025, and another order earlier this year. When a regulator keeps coming back at the same name, the message isn't that the fines are getting worse — it's that the AER's data systems remember you, and the directing minds at new ownership inherit the track record. For any operator going through M&A or a change of control: due diligence on compliance history isn't a legal formality, it's a forecast of your relationship with the regulator on day one. Pull the compliance dashboard entries before you close."
+  },
+  {
+    "hash": "b31098137b356806",
+    "title": "B.C. gas station fined $800,000 for 105,000-litre fuel leak — Lhtako Gas pleads guilty under federal CEPA storage tank regulations",
+    "url": "https://www.castanet.net/news/BC/640889/B-C-gas-station-fined-for-multi-year-leak-that-released-105-000-litres-of-fuel",
+    "source": "Castanet (Canadian Press)",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-11",
+    "excerpt": "Lhtako Gas and Convenience Store Ltd., a First Nation-owned service station near Quesnel, was fined $800,000 in BC Provincial Court after pleading guilty to offences under the federal Storage Tank Systems for Petroleum Products and Allied Petroleum Products Regulations (CEPA 1999). About 105,000 litres of fuel leaked from a damaged underground fuel line between November 2020 and June 2022, contaminating soil, groundwater and indoor air at neighbouring properties and triggering drinking-water advisories. Sentence also requires updated training, a lessons-learned report and listing on the federal Environmental Offenders Registry.",
+    "categories": [
+      "regulatory",
+      "environmental",
+      "emergency_response"
+    ],
+    "keywords_matched": [
+      "CEPA",
+      "storage tank",
+      "fuel leak",
+      "Environmental Damages Fund",
+      "First Nation"
+    ],
+    "score": 68,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-15T13:49:31Z",
+    "approved": true,
+    "vn_commentary": "A $800K fine on a single retail gas station should jolt every upstream and midstream operator with aboveground or underground petroleum storage on federal lands, on reserve, or in any federally-regulated facility. The CEPA Storage Tank Systems Regulations are the quiet compliance file people forget about — they don't make the AER or BCER bulletin cycles because ECCC enforces them directly through the federal Environmental Offenders Registry. The damning facts here: a 2020 construction-phase pipe damage went unnoticed for 19 months, the operator didn't take the system out of service when the leak was discovered, and the engineering package on the replacement system wasn't finalized before start-up. Any of those three happens routinely at remote energy facilities. If your Phase 1 ESA on an acquisition target doesn't include a working storage-tank regulatory review and a release-detection test history, you're buying this liability. Run the check."
   }
 ]
