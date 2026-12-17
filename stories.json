@@ -4078,5 +4078,100 @@
     "added_at": "2026-12-16T13:49:25Z",
     "approved": true,
     "vn_commentary": "I've been watching the MAGA Energy file since April — it's become the AER's showcase for how far the regulator will push when a licensee stacks up unpaid municipal taxes and environmental non-compliance. The suspension in April, the abandonment order in September, and now this appeal matter for every operator with exposure to the new liability framework. How the Hearing Commissioners handle Proceeding 473 — particularly on the interplay between regulatory compliance, unpaid taxes, and the AER's statutory enforcement authority — will shape what distressed licensees can realistically push back on. If you're an operator facing OneStop liability flags, Directive 067 eligibility reviews, or municipal tax arrears, the arguments in this proceeding are worth tracking closely, because the AER's response will set the tone for similar enforcement actions through 2027."
+  },
+  {
+    "hash": "44dcbc563d3f519e",
+    "title": "Pembina Pipeline details C$13B development backlog + 2027 guidance — Pacific Link CER filing slated for early 2027",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/pembina-pipeline-details-13-billion-in-projects-it-has-in-development",
+    "source": "BNN Bloomberg / Canadian Press",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-16",
+    "excerpt": "Calgary-based Pembina Pipeline released 2027 guidance (adjusted EBITDA C$4.4-4.7B, capital program ~C$1.27B) and laid out an over-C$20B total backlog — ~C$7B under construction (Cedar LNG, Greenlight Electricity Centre, Peace Pipeline expansions, Prince Rupert Terminal Optimization, Heartland Extraction, Nipisi Optimization, Hythe NGL) and ~C$13B under development. Development bucket includes a 10% interest in the government-led Pacific Link oil pipeline (regulatory application to CER planned for early 2027, with option on another 10% post-startup), Greenlight Phase II at Sturgeon County feeding Meta's planned data centre, Peace Pipeline expansions, Nipisi expansion, butane value enhancement, and Alliance Heartland Expansion. CEO Scott Burrows said policy support is building behind infrastructure to connect Canadian energy to global markets.",
+    "categories": [
+      "oil",
+      "gas",
+      "lng",
+      "pipeline",
+      "data_centers",
+      "regulatory",
+      "acquisitions_md"
+    ],
+    "keywords_matched": [
+      "Pembina Pipeline",
+      "Pacific Link",
+      "Cedar LNG",
+      "Greenlight",
+      "Peace Pipeline",
+      "Nipisi",
+      "CER application",
+      "$13 billion",
+      "Meta data centre"
+    ],
+    "score": 85,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-17T13:47:48Z",
+    "approved": true,
+    "vn_commentary": "Pembina's 2027 package is the clearest picture yet of how the Canada-Alberta MOU and Carney's 'major projects' push translate into actual steel in the ground. Pacific Link gets a regulatory application early next year — that's the CER project to watch, because its approval path will test whether the new fast-track framework actually delivers. For operators in the Peace, this is good news on takeaway: Peace Pipeline expansions, Nipisi, Birch-to-Taylor, Fox Creek-to-Namao all feed into it. And Greenlight Phase II confirms what AESO's long-term outlook flagged last week — gas-fired data centre power at scale is coming to Alberta's industrial heartland, with Pembina positioning as the gas-to-power integrator rather than just a toll road."
+  },
+  {
+    "hash": "1d4b224ff7d5fcf5",
+    "title": "Canadian oil & gas M&A hits C$48.8B in 2026 — highest since 2014, 54% jump YoY (Sayer Energy data)",
+    "url": "https://boereport.com/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
+    "source": "BOE Report / Reuters",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-16",
+    "excerpt": "Sayer Energy Advisors' early-December tally puts 2026 Canadian oil and gas transaction value at C$48.8B (US$33.9B) across 73 deals over C$5M — up 54% from 2025 and the highest since 2014, though still below the 2012 record of C$54.7B. Largest driver is Shell's C$22B acquisition of ARC Resources (biggest-ever foreign purchase of a Canadian E&P), followed by Cenovus-Athabasca Oil and Strathcona-Greenfire in the oil sands. Analysts attribute the momentum to high crude prices following the Iran war and Strait of Hormuz disruptions, Prime Minister Carney's push to accelerate fossil fuel development, and a shrinking pool of remaining targets — meaning fewer but larger deals ahead. RBC's Curtis Dunford flagged 2027 as potentially a 'big year' for major infrastructure construction if proposed export pipelines advance.",
+    "categories": [
+      "oil",
+      "gas",
+      "acquisitions_md"
+    ],
+    "keywords_matched": [
+      "M&A",
+      "Sayer Energy Advisors",
+      "Shell ARC Resources",
+      "Cenovus Athabasca",
+      "Strathcona Greenfire",
+      "Montney",
+      "Western Canadian Sedimentary Basin",
+      "$48.8 billion"
+    ],
+    "score": 80,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-17T13:47:48Z",
+    "approved": true,
+    "vn_commentary": "This is the year-end M&A scorecard and it tells a clear story: the WCSB is consolidating fast, and the remaining operators are bigger, better-capitalized, and more compliance-mature than the sector was five years ago. For junior operators that's a mixed picture — exit multiples are strong, but buyers are scrutinizing LMR, ARO estimates, and TIER compliance line-by-line in due diligence. Shell's ARC purchase alone put a major global player at the top of the Montney, which raises the regulatory bar across the board. We're seeing more pre-transaction compliance audits than at any point in my 30 years, and that's showing up as a competitive advantage for sellers who have their directive-compliance files in order before the data room opens."
+  },
+  {
+    "hash": "3e15989b63e1f0b6",
+    "title": "AESO cuts large data centre threshold from 75 MW to 20 MW effective Dec 11 — DTS contracts for non-tethered loads paused",
+    "url": "https://calgarydispatch.com/article/aeso-lowers-large-data-centre-threshold-from-75-mw-to-20-mw",
+    "source": "Calgary Dispatch",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-12",
+    "excerpt": "AESO announced Friday Dec 11 that the 'large data centre' threshold under Alberta's Data Centre Regulation drops from 75 MW to 20 MW, effective immediately, following a Dec 10 direction letter from Affordability and Utilities Minister RJ Sigurdson. Newly-captured 20-75 MW projects face the regulation's priority/criteria/curtailment rules, including dedicated-generation preference and readiness tests for site control, zoning, financing, permits and water licences. AESO has also suspended execution of DTS contracts for non-tethered large data centre loads pending further rule-making. More than 1,400 MW of sub-75 MW requests were in the queue — including projects deliberately scoped to 74.9 MW to avoid classification. BYOG Phase 2A intake opens Jan 6, 2027 for six weeks (up to 1,250 MW aggregate demand supported by underutilized/mothballed generation); distribution-connected rules to be filed with AUC in January 2027.",
+    "categories": [
+      "power_electricity",
+      "data_centers",
+      "regulatory",
+      "gas"
+    ],
+    "keywords_matched": [
+      "AESO",
+      "Data Centre Regulation",
+      "20 MW threshold",
+      "BYOG Phase 2A",
+      "DTS contracts",
+      "Minister Sigurdson",
+      "AUC"
+    ],
+    "score": 90,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-17T13:47:48Z",
+    "approved": true,
+    "vn_commentary": "Alberta just pulled the data centre threshold down by nearly 4x — any 20 MW+ facility now sits inside the same framework that was built for hyperscale. The gaming at 74.9 MW is exactly the kind of threshold-shopping Minister Sigurdson's letter was reacting to. For operators and developers: if you had a transmission-connected project in the 20-75 MW range on the drawing board, the application calculus has changed overnight — dedicated generation (BYOG) just became the practical path for anyone who wants capacity firmness, and the Jan 6 BYOG intake is where that competition will play out. Distribution-connected rules are coming in January via an AUC filing — that'll be the next shoe to drop for smaller sites. Operators in the gas midstream and behind-the-meter power space (Pembina, TC Energy, Capital Power now Apollo-owned) are positioning for exactly this: tethered gas-fired generation becomes the commercial winner."
   }
 ]
