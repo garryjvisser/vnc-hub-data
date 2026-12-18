@@ -4173,5 +4173,64 @@
     "added_at": "2026-12-17T13:47:48Z",
     "approved": true,
     "vn_commentary": "Alberta just pulled the data centre threshold down by nearly 4x — any 20 MW+ facility now sits inside the same framework that was built for hyperscale. The gaming at 74.9 MW is exactly the kind of threshold-shopping Minister Sigurdson's letter was reacting to. For operators and developers: if you had a transmission-connected project in the 20-75 MW range on the drawing board, the application calculus has changed overnight — dedicated generation (BYOG) just became the practical path for anyone who wants capacity firmness, and the Jan 6 BYOG intake is where that competition will play out. Distribution-connected rules are coming in January via an AUC filing — that'll be the next shoe to drop for smaller sites. Operators in the gas midstream and behind-the-meter power space (Pembina, TC Energy, Capital Power now Apollo-owned) are positioning for exactly this: tethered gas-fired generation becomes the commercial winner."
+  },
+  {
+    "hash": "38a35b0adb40ffd7",
+    "title": "AER Bulletin 2026-49 — Revised Edition of Directive 081 (Water Disposal Limits and Reporting Requirements)",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-49",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-17",
+    "excerpt": "The AER released a revised edition of Directive 081: Water Disposal Limits and Reporting Requirements on December 17, 2026. Directive 081 governs how operators report produced water, disposal volumes and source-water use for Alberta oil and gas operations.",
+    "categories": [
+      "oil",
+      "gas",
+      "regulatory",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "AER",
+      "Directive 081",
+      "water disposal",
+      "revised edition"
+    ],
+    "score": 88,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-18T13:48:53Z",
+    "approved": true,
+    "vn_commentary": "Directive 081 is the backbone of how Alberta operators report water disposal and source-water use — anyone running SAGD, CBM, or water-flood operations has 081 compliance baked into their routine filings. A revised edition means the reporting forms, thresholds, or exemption pathways you've been using may have shifted. Pull the new PDF, redline against your current internal procedures, and get your measurement, accounting and Petrinex submission leads together before year-end. Don't wait for a bulletin inspection to catch the change — the AER expects licensees to track directive revisions on release."
+  },
+  {
+    "hash": "3236a98fa555288f",
+    "title": "AER Bulletin 2026-48 — Revised editions of Directives 013, 037, 056 and Manual 012; rescission of Directive 033 and Interim Directive 90-01",
+    "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-48",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-16",
+    "excerpt": "On December 16, 2026 the AER released new editions of Directive 013 (Suspension Requirements for Wells), Directive 037 (Service Rig Inspection Manual), Directive 056 (Energy Development Applications and Schedules) and Manual 012 (Energy Development Application Guide), and rescinded Directive 033 (Guidelines for Oilfield Drilling Waste) and Interim Directive 90-01. This is the largest bundled directive refresh of 2026 and touches well suspension, service-rig safety, and the full D056 application pathway.",
+    "categories": [
+      "oil",
+      "gas",
+      "regulatory",
+      "safety",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "AER",
+      "Directive 013",
+      "Directive 037",
+      "Directive 056",
+      "Manual 012",
+      "Directive 033 rescinded",
+      "Interim Directive 90-01",
+      "revised edition"
+    ],
+    "score": 94,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-18T13:48:53Z",
+    "approved": true,
+    "vn_commentary": "This is the biggest AER directive package of the year and it will land on every operator in Alberta — the D056 edition alone changes how new applications and schedules are filed, and Manual 012 is the step-by-step companion. D013 (suspensions) and D037 (service rig inspection) go straight to field operations and safety management systems, so your well abandonment, suspension and workover planners need to re-baseline immediately. Rescinding D033 and Interim Directive 90-01 is housekeeping, but check whether anything you were relying on in those directives has been folded elsewhere or quietly dropped. Priority this week: read the bulletin, map each change to your ERP, DRP, suspension and application procedures, and update your OneStop submission templates. If you are mid-D056 application right now, confirm whether transition provisions apply — don't assume the new edition only applies to new files."
   }
 ]
