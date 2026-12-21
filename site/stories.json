@@ -4232,5 +4232,95 @@
     "added_at": "2026-12-18T13:48:53Z",
     "approved": true,
     "vn_commentary": "This is the biggest AER directive package of the year and it will land on every operator in Alberta — the D056 edition alone changes how new applications and schedules are filed, and Manual 012 is the step-by-step companion. D013 (suspensions) and D037 (service rig inspection) go straight to field operations and safety management systems, so your well abandonment, suspension and workover planners need to re-baseline immediately. Rescinding D033 and Interim Directive 90-01 is housekeeping, but check whether anything you were relying on in those directives has been folded elsewhere or quietly dropped. Priority this week: read the bulletin, map each change to your ERP, DRP, suspension and application procedures, and update your OneStop submission templates. If you are mid-D056 application right now, confirm whether transition provisions apply — don't assume the new edition only applies to new files."
+  },
+  {
+    "hash": "ad598c75d2958957",
+    "title": "South Bow to acquire PetroChina's 50% stake in Grand Rapids Pipeline for $920M — Alberta oilsands takeaway consolidates under one owner",
+    "url": "https://boereport.com/2026/12/17/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/",
+    "source": "BOE Report",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-17",
+    "excerpt": "South Bow Corp. (TSX: SOBO) agreed to buy PetroChina's remaining 50% interest in the 460 km Grand Rapids Pipeline System for roughly $920 million, closing in Q1 2027. The deal makes South Bow the sole owner of the northeastern Alberta oilsands-to-Edmonton takeaway line, backed by long-term contracts through 2043, and resolves outstanding litigation and arbitration tied to PetroChina's November 2025 buyout option. South Bow expects ~US$75M annualized EBITDA and ~US$60M distributable cash flow in year one.",
+    "categories": [
+      "oil",
+      "pipeline",
+      "acquisitions_md",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Grand Rapids",
+      "South Bow",
+      "PetroChina",
+      "pipeline",
+      "oilsands",
+      "takeaway",
+      "Alberta"
+    ],
+    "score": 82,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-21T13:47:37Z",
+    "approved": true,
+    "vn_commentary": "The Grand Rapids system moves roughly 900,000 bpd of oilsands production from Fort MacKay area to Edmonton — a core piece of Alberta takeaway. Consolidating 100% under a Canadian-controlled operator removes the Chinese state-owned co-ownership complication that had dragged into arbitration. For operators relying on Grand Rapids tolls, the practical implication is one counterparty, one tariff conversation, and cleaner integration with South Bow's Blackrod and Keystone systems. Expect more clarity on connection applications and capacity nominations post-close in Q1 2027. Nothing on this changes safety or integrity obligations — those sit with South Bow as sole operator now."
+  },
+  {
+    "hash": "5ff4d5d9deee7989",
+    "title": "BCER TU 2026-23 — Updated Draft Guidelines for the Heritage Conservation Program",
+    "url": "https://www.bc-er.ca/news/updated-draft-guidelines-for-the-heritage-conservation-program-tu-2026-23/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-18",
+    "excerpt": "The BC Energy Regulator posted Technical Update 2026-23 with updated draft guidelines for the Heritage Conservation Program. The update revises how permit applicants and holders identify, assess and manage impacts to archaeological and heritage resources under the Heritage Conservation Act during energy resource activities. Permittees should review the revised guidelines and update their archaeological impact assessment and consultation workflows accordingly.",
+    "categories": [
+      "regulatory",
+      "environmental",
+      "oil",
+      "gas",
+      "pipeline"
+    ],
+    "keywords_matched": [
+      "BCER",
+      "Technical Update",
+      "TU 2026-23",
+      "Heritage Conservation",
+      "archaeological",
+      "permit"
+    ],
+    "score": 70,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-21T13:47:37Z",
+    "approved": true,
+    "vn_commentary": "Heritage Conservation Act files are one of the quieter deal-killers in BC — an overlooked archaeological overview assessment or a First Nations referral done the old way can stall a pipeline or facility permit for months. BCER updating its draft guidelines means expect new or clarified triggers for AIAs, consultation standards and reporting formats. Review current AIA protocols against the draft now, flag any workflow changes to your Qualified Environmental Professionals and First Nations relations leads, and submit comments during the consultation window if your project is mid-flight. Catching a mismatch at the guideline stage is cheaper than at permit review."
+  },
+  {
+    "hash": "7719eb9331c5afdf",
+    "title": "The Hub: 2026 was the year Canadian LNG entered prime time — Studio.Energy/ATB model $19B/yr GDP boost at 50 Mt capacity",
+    "url": "https://thehub.ca/2026/12/20/2026-the-year-canadian-lng-entered-prime-time",
+    "source": "The Hub",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-20",
+    "excerpt": "The Hub's Alberta Bureau Chief Falice Chin lays out 2026 as the year Canadian LNG crossed from debate to committed investment: LNG Canada's $33B Phase 2 FID at Kitimat, Woodfibre and Cedar LNG under construction, and ~$30B Ksi Lisims pre-FID with Germany, Australia and UK offtakes signed. Carney is targeting 50 mtpa export capacity by the early 2030s (from 14 mtpa today) with possible doubling by 2040. Studio.Energy/ATB Economics modelling puts 50 Mt West Coast capacity by 2035 at ~$19B/yr real GDP and ~66,500 jobs/yr, with BC as the primary beneficiary — but flags global supply-glut risk and high domestic construction costs.",
+    "categories": [
+      "lng",
+      "gas",
+      "pipeline",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "LNG Canada",
+      "Ksi Lisims",
+      "Woodfibre",
+      "Cedar",
+      "Carney",
+      "ATB",
+      "BC"
+    ],
+    "score": 75,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-21T13:47:37Z",
+    "approved": true,
+    "vn_commentary": "A useful year-end framing for anyone pitching compliance work to upstream Montney producers or EPC firms touching LNG facilities. The 50 Mt target reshapes the pipeline, facilities, and HSE regulatory load across Northeast BC and the corridor west — BCER permit volumes, Coastal GasLink and TC pipeline hookups, LNG-specific CSA Z276 work, and marine terminal ERP requirements all scale with it. If you're advising a Montney operator, this is the order-of-magnitude they're planning around for 2027-2035. The construction cost and glut flags are real — tie compliance-cost efficiency into any proposal pitching into that capex cycle."
   }
 ]
