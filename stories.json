@@ -1,5 +1,69 @@
 [
   {
+    "hash": "10a7b7d030c6eeed",
+    "title": "B.C. unwinds core Clean Energy Act objectives — 93% clean target, GHG-priority rule, and BC Hydro inflation rate cap all out (Energy Objectives Regulation)",
+    "url": "https://news.gov.bc.ca/releases/2026EMPR0061-001199",
+    "source": "B.C. Ministry of Energy, Mines and Petroleum Resources",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-18",
+    "excerpt": "Energy Minister Larry Neufeld announced five amendments to the Energy Objectives Regulation under the Clean Energy Act: reliable energy supply becomes an explicit provincial priority; the 100% clean/renewable electricity requirement drops to 93%; the clean-electricity acquisition objective is removed (BC Hydro and FortisBC gain flexibility to choose natural gas); the cap tying BC Hydro rate increases to inflation is lifted; and priority for greenhouse-gas-reduction objectives over other energy goals is removed. BC Hydro CEO Charlotte Mitha said the flexibility helps meet increasing demand and maintain reliability. The changes fulfill Neufeld's November 2026 mandate letter; no effective date is given. The BCUC retains discretion to balance emissions reductions with reliability, affordability and economic development.",
+    "categories": [
+      "regulatory",
+      "power_electricity",
+      "gas",
+      "data_centers",
+      "carbon_climate"
+    ],
+    "keywords_matched": [
+      "Clean Energy Act",
+      "Energy Objectives Regulation",
+      "93% renewable",
+      "BC Hydro",
+      "FortisBC",
+      "natural gas",
+      "Neufeld",
+      "BCUC"
+    ],
+    "score": 94,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2026-12-22T13:47:46Z",
+    "approved": true,
+    "vn_commentary": "This is the biggest BC power-sector rewrite since the Clean Energy Act was passed. For anyone building — or hoping to serve — electrification load, LNG facilities, data centres, or mining in BC, the signal is clear: Victoria is prioritizing reliability and affordability over the old 100%-clean electricity orthodoxy, and BC Hydro and FortisBC now have a legally sanctioned path to add natural gas generation. Two practical implications. First, the 7-point gap between 100% and 93% is roughly where the system can lean on gas peakers and backup capacity to firm the renewables build — that unlocks faster large-load approvals (think the lower AESO BYOG-style data centre threshold BC's been flirting with). Second, removing the inflation cap on BC Hydro rates sets up a rate case cycle that funds North Coast Transmission, LNG Canada Phase 2 power, Cedar LNG, Woodfibre and the Ksi Lisims electrification piece — expect industrial rate classes to see transmission charges climb to fund it. If you're running a facility in northeast BC, model a 10-15% jump in delivered power costs over the next five years and watch the BCUC's next reliability/affordability filing carefully. Combine this with the Dec 11 royalty rewrite and BC is quietly resetting the whole framework for energy-intensive projects."
+  },
+  {
+    "hash": "f30746e71dfc36ca",
+    "title": "Bill C-39 Building Canada Strong Act receives Royal Assent — major-projects fast track now federal law",
+    "url": "https://www.ctvnews.ca/politics/article/major-projects-legislation-c-39-passes-senate-receives-royal-assent/",
+    "source": "CTV News / Government of Canada",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-16",
+    "excerpt": "The Senate passed Bill C-39 — the Building Canada Strong Act / Major Projects Act — and it received Royal Assent on December 16, 2026, giving the federal government statutory authority to designate projects as being in the national interest and move them from proposal to decision within one year. Pacific Link, Ksi Lisims LNG, LNG Canada Phase 2 and other national-interest projects now have the formal legislative backing for the accelerated review process the government has been using administratively. First Nations opponents have said they will continue legal challenges. Amendments and companion regulations will set the review procedures operators must follow.",
+    "categories": [
+      "regulatory",
+      "oil",
+      "gas",
+      "pipeline",
+      "lng",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "Bill C-39",
+      "Building Canada Strong Act",
+      "Major Projects Act",
+      "Royal Assent",
+      "national interest",
+      "Pacific Link",
+      "Ksi Lisims"
+    ],
+    "score": 97,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-22T13:47:46Z",
+    "approved": true,
+    "vn_commentary": "This is the piece that completes the national-interest project framework. The administrative fast-track Carney has been running since October 1 for Pacific Link now has statutory grounding — which means decisions made under the Act can be defended against the legal challenges already filed by First Nations and environmental groups, and the one-year decision window is real. For operators with projects that could qualify — new pipelines, LNG, offshore CCUS, interprovincial transmission, critical minerals — this changes the risk calculus. The upside is a predictable federal path with less chance of indefinite CER delay; the downside is intensified Indigenous consultation requirements and heightened litigation risk at every step, because this is now the forum where opponents will fight. Watch for the first set of regulations specifying how proposed projects nominate themselves, how IAAC integrates, and what role the CER retains on the technical side. For anyone with a proposed asset that touches federal jurisdiction, the first test of the Act — likely a Pacific Link decision package — will set the template for everyone else."
+  },
+  {
     "hash": "9f3daf07f84ccff8",
     "title": "AER Directive 011 revisions — pipelines pulled into Alberta's estimated liability framework for the first time; feedback window open",
     "url": "https://www.aer.ca/about-aer/media-centre/bulletins/bulletin-2026-44",
