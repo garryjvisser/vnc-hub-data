@@ -4386,5 +4386,31 @@
     "added_at": "2026-12-21T13:47:37Z",
     "approved": true,
     "vn_commentary": "A useful year-end framing for anyone pitching compliance work to upstream Montney producers or EPC firms touching LNG facilities. The 50 Mt target reshapes the pipeline, facilities, and HSE regulatory load across Northeast BC and the corridor west — BCER permit volumes, Coastal GasLink and TC pipeline hookups, LNG-specific CSA Z276 work, and marine terminal ERP requirements all scale with it. If you're advising a Montney operator, this is the order-of-magnitude they're planning around for 2027-2035. The construction cost and glut flags are real — tie compliance-cost efficiency into any proposal pitching into that capex cycle."
+  },
+  {
+    "hash": "f82c8056579dd775",
+    "title": "BCER provides update on Woodfibre LNG waste discharge authorization application",
+    "url": "https://www.bc-er.ca/news/bcer-provides-update-on-woodfibre-lng-waste-discharge-authorization-application/",
+    "source": "BC Energy Regulator",
+    "jurisdiction": "British Columbia",
+    "published_at": "2026-12-21",
+    "excerpt": "BCER issued a news release updating the public on the status of the waste discharge authorization application for the Woodfibre LNG project at Howe Sound (near Squamish). The project is a major LNG export facility under construction with first LNG targeted for 2027, and a waste discharge authorization is required under the Environmental Management Act framework the BCER administers following its mandate expansion. The release sits in BCER's News Releases & Statements category and follows an earlier Environmental Protection Notice posted November 5 for Woodfibre LNG effluent discharge.",
+    "categories": [
+      "lng",
+      "regulatory",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "Woodfibre LNG",
+      "BCER",
+      "waste discharge authorization",
+      "Howe Sound"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-23T13:46:27Z",
+    "approved": true,
+    "vn_commentary": "If you're a BC operator thinking the BCER's expanded mandate under the Energy Resource Activities Act was just an administrative name change, Woodfibre LNG's waste discharge file is the counterargument. BCER now handles the Environmental Management Act authorizations that used to sit with ENV, and the regulator is working through the first big LNG test case with a project under active construction. Watch two things: the timeline between application update and final authorization, which sets the expectation for every LNG, pipeline and processing proponent behind Woodfibre in the queue; and what conditions BCER attaches — effluent limits, monitoring frequency, reporting triggers — because those become the template. If you're an EPC or operator on Howe Sound or a comparable coastal site, pull the application record now and benchmark your own discharge design against what BCER is signaling here. The federal $200M stake Ottawa committed to Woodfibre LNG in November makes this file a political as well as a technical one, which usually means longer, more detailed written reasons once the decision drops."
   }
 ]
