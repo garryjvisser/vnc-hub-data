@@ -4412,5 +4412,150 @@
     "added_at": "2026-12-23T13:46:27Z",
     "approved": true,
     "vn_commentary": "If you're a BC operator thinking the BCER's expanded mandate under the Energy Resource Activities Act was just an administrative name change, Woodfibre LNG's waste discharge file is the counterargument. BCER now handles the Environmental Management Act authorizations that used to sit with ENV, and the regulator is working through the first big LNG test case with a project under active construction. Watch two things: the timeline between application update and final authorization, which sets the expectation for every LNG, pipeline and processing proponent behind Woodfibre in the queue; and what conditions BCER attaches — effluent limits, monitoring frequency, reporting triggers — because those become the template. If you're an EPC or operator on Howe Sound or a comparable coastal site, pull the application record now and benchmark your own discharge design against what BCER is signaling here. The federal $200M stake Ottawa committed to Woodfibre LNG in November makes this file a political as well as a technical one, which usually means longer, more detailed written reasons once the decision drops."
+  },
+  {
+    "hash": "da94ddfb525b2a50",
+    "title": "TC Energy to spend C$5.8B on Western Canada NGTL expansion — $3.3B Alberta Growth Connector filed with CER, 370 km, in-service Nov 2030",
+    "url": "https://thelogic.co/briefing/tc-energy-to-spend-5-8b-on-natural-gas-pipelines-in-western-canada/",
+    "source": "The Logic (Meghan Potkins)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-22",
+    "excerpt": "TC Energy's CER filing sets a new $3.3B cost estimate for the proposed Alberta Growth Connector — a 370 km NGTL gas pipeline to supply the oilsands with Nov 2030 in-service — inside a C$5.83B five-year NGTL expansion outlook. TC flags that timelines depend on federal Bill C-39 implementation to speed approvals, and names oilsands, gas-fired power (including data centres) and petrochemicals as the demand drivers. The filing is one of the largest Western Canada midstream commitments of 2026.",
+    "categories": [
+      "gas",
+      "pipeline",
+      "regulatory",
+      "data_centers"
+    ],
+    "keywords_matched": [
+      "TC Energy",
+      "NGTL",
+      "Alberta Growth Connector",
+      "Canada Energy Regulator",
+      "Bill C-39",
+      "oilsands",
+      "data centres"
+    ],
+    "score": 92,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-25T13:42:41Z",
+    "approved": true,
+    "vn_commentary": "This is the pipeline capacity bet that goes with the Carney-Smith grand bargain and C-39. TC Energy is telling the CER — and the market — they'll put $5.8B on the table for NGTL expansion over five years, with the Alberta Growth Connector as the headline. That's a direct read on where the Western Canada gas call is coming from: oilsands SAGD growth, gas-fired power for AESO/BYOG data centres, and petchem. The 2030 in-service date is aggressive, and TC's point is well taken — without C-39 cutting federal review timelines, that date slips. For producers, this is the first concrete signal that NGTL constraint relief is real but years out; plan accordingly for 2027-29 pricing and egress. For midstream and gas-fired generation developers, the demand case just got a credibility boost from the biggest Western Canada pipeliner."
+  },
+  {
+    "hash": "b5c949ee61829f5d",
+    "title": "S&P Global Platts — Canada's permitting reform to speed energy approvals, reduce political risk (Dec 22 analysis)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/122226-canadas-permitting-reform-to-speed-energy-approvals-reduce-political-risk",
+    "source": "S&P Global Platts",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-22",
+    "excerpt": "S&P Global's post-Royal-Assent read on Bill C-39 (Building Canada Strong Act): the federal cap of one year on energy infrastructure reviews moves most pipeline decisions from cabinet to the CER, with cabinet approval reserved for pipelines with more than 300 km of new right-of-way (up from 40 km under the previous system). Osler's Sander Duncanson calls it a 'big deal' but names Indigenous rights as the main implementation challenge. CAPP and TC Energy are cited as supportive of the structural change.",
+    "categories": [
+      "regulatory",
+      "pipeline",
+      "oil",
+      "gas"
+    ],
+    "keywords_matched": [
+      "Bill C-39",
+      "Building Canada Strong Act",
+      "Canadian Energy Regulator",
+      "permitting reform",
+      "right-of-way threshold",
+      "Indigenous consultation"
+    ],
+    "score": 82,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-25T13:42:41Z",
+    "approved": true,
+    "vn_commentary": "We already flagged C-39 getting Royal Assent — this is the first serious market-facing read on what it actually changes. The 300 km cabinet threshold (versus 40 km) is the single most important detail for Alberta-to-coast infrastructure: most intra-provincial expansions now land fully with the CER, with cabinet reserved for the truly nation-scale lines. S&P and Osler both call out Indigenous consultation as the live risk — the statute shortens timelines but doesn't shortcut constitutional duty. For AB/BC operators scoping expansions or tie-ins in 2027-28, the practical takeaway: your filings now live or die on CER completeness, and your Indigenous engagement needs to be front-loaded, not back-loaded. The political-risk reduction S&P describes is real, but it's conditional on operators actually using the runway properly."
+  },
+  {
+    "hash": "39b7aea77964f865",
+    "title": "McCarthy Tétrault — Developing a Data Centre in Alberta: a practical guide (Bill 42, AUC, AESO BYOG1, Jan 6 intake)",
+    "url": "https://www.mccarthy.ca/en/insights/publications/developing-a-data-centre-in-alberta-a-practical-guide",
+    "source": "McCarthy Tétrault",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-21",
+    "excerpt": "McCarthy's year-end practical guide consolidates Alberta's data-centre framework: Bill 42 + Data Centre Regulation, AUC's expanded role, and AESO's BYOG process. BYOG1 opens Jan 6, 2027 for six weeks, accepts gas-fired and underutilized/mothballed units, caps tethered load at 1,250 MW, and bridging limit is 0 MW. Siting hurdles include 600 m minimum setback from homes (≥10 MW), cabinet approval for designated high-quality agricultural land until Sep 20, 2027, and closed Bow/Oldman/South Saskatchewan surface water basins.",
+    "categories": [
+      "data_centers",
+      "regulatory",
+      "power_electricity",
+      "gas"
+    ],
+    "keywords_matched": [
+      "Bill 42",
+      "Data Centre Regulation",
+      "AESO",
+      "BYOG",
+      "AUC",
+      "tethered generation",
+      "data centre siting",
+      "20 MW threshold"
+    ],
+    "score": 88,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-25T13:42:41Z",
+    "approved": true,
+    "vn_commentary": "This is the clearest consolidated roadmap I've seen for how Alberta's data-centre framework actually operates on the ground. The Jan 6 BYOG1 intake window is now close enough that gas-fired generation developers and midstream supply counterparties need to know where their load tethers sit. Two numbers to track: the 1,250 MW tethered-load cap for BYOG1 and the hard 0 MW bridging limit — a data centre literally cannot energize ahead of its tethered generation. Pair that with the 600 m residential setback for anything 10 MW and above, the agricultural-land cabinet gate (until Sep 2027), and closed surface-water basins in southern Alberta, and you end up with siting constrained toward northern and central Alberta on brownfield/industrial parcels with existing water licences or non-potable options. For compliance work, this guide is a useful template to map a client's own site against the Water Act, municipal zoning and AESO queue positions in one pass."
+  },
+  {
+    "hash": "6fa99afa1bc98300",
+    "title": "Alberta renews 13¢/litre fuel tax holiday for Q1 2027 — Finance Minister Nixon, $750M revenue forgone, WTI formula overridden",
+    "url": "https://boereport.com/2026/12/17/alberta-to-renew-gas-tax-holiday-for-three-more-months-until-end-of-march/",
+    "source": "BOE Report / Canadian Press",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-17",
+    "excerpt": "Finance Minister Jason Nixon confirmed Alberta will again waive the full 13¢/litre provincial fuel tax on gasoline and diesel for Q1 2027. Under the province's WTI-linked formula, a partial 9¢ tax would have returned Jan 1 (WTI averaged US$82.37 since mid-November). Nixon estimates the holiday forgoes $750M over six months. Alberta now forecasts an $8.5B surplus against a $9.4B deficit originally expected for 2026-27, assuming WTI averages US$83.50.",
+    "categories": [
+      "tax_finance",
+      "oil"
+    ],
+    "keywords_matched": [
+      "fuel tax",
+      "Alberta Fuel Tax Act",
+      "WTI",
+      "royalties",
+      "provincial budget"
+    ],
+    "score": 78,
+    "tier": 2,
+    "is_update": true,
+    "added_at": "2026-12-25T13:42:41Z",
+    "approved": true,
+    "vn_commentary": "Straightforward operational win for Alberta field operators. Three more months of zero provincial fuel tax on gas and diesel means roughly 13¢/litre staying with the operator — material for trucking fleets, hotshot/vac truck contractors and well-site diesel gensets heading into Q1. The policy also tells you the political signal: Nixon is overriding his own WTI-linked formula (the 9¢ auto-trigger should have hit Jan 1), using strong royalty revenue to fund the holiday through the quarter. For budget planning, don't assume the tax stays off past March — the formula comes back into view in April, and an October 2027 election is the next political cycle marker. For compliance work, the practical note is bookkeeping: operators need to confirm their fuel suppliers are passing the exemption through correctly and that interprovincial fleet reporting (BC, SK, federal excise) stays accurate while Alberta's 0¢ runs."
+  },
+  {
+    "hash": "02427187e653f1d1",
+    "title": "EDF challenges Alberta's claim of 62% methane reduction — says industry-reported data under-counts; federal aerial inventory shows ~41%",
+    "url": "https://blogs.edf.org/energyexchange/2026/12/18/albertas-questionable-claims-of-62-methane-reductions-are-no-substitute-for-verified-progress-on-climate/",
+    "source": "Environmental Defense Fund (Energy Exchange Blog)",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-18",
+    "excerpt": "EDF pushes back on Alberta's November claim of 62% methane reductions since 2014, arguing industry self-reporting undercounts emissions. EDF cites the federal measurement-based inventory (aerial measurements) which shows AB emissions nearly double industry-reported figures and a reduction closer to 41%. The blog urges Ottawa not to allow provinces to weaken federal methane standards finalized Dec 2025 (72% target).",
+    "categories": [
+      "carbon_climate",
+      "regulatory",
+      "oil",
+      "gas",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "methane",
+      "methane reduction",
+      "federal regulations",
+      "aerial measurement",
+      "equivalency agreement"
+    ],
+    "score": 72,
+    "tier": 3,
+    "is_update": false,
+    "added_at": "2026-12-25T13:42:41Z",
+    "approved": true,
+    "vn_commentary": "This is NGO advocacy, not a regulator move, but it's worth tracking because it's the opening shot in what will be a 2027 fight over Canada-Alberta methane equivalency. The gap EDF is pointing to — self-reported vs aerially-measured emissions — is real, and it's the same gap that top-down studies (Scientific Reports, UofA, CSU) have been documenting for years. For operators, the compliance signal is clear: assume federal reviewers will give more weight to measurement-based inventories, not reported volumes, in equivalency assessments. If you've been relying on default emission factors for pneumatics, tanks or compressor venting, 2027 is the year to validate those with actual OGI/aerial surveys. The 72% federal target is a hard number — whatever shape equivalency takes, the backstop numbers won't be loose."
   }
 ]
