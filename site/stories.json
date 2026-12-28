@@ -4557,5 +4557,64 @@
     "added_at": "2026-12-25T13:42:41Z",
     "approved": true,
     "vn_commentary": "This is NGO advocacy, not a regulator move, but it's worth tracking because it's the opening shot in what will be a 2027 fight over Canada-Alberta methane equivalency. The gap EDF is pointing to — self-reported vs aerially-measured emissions — is real, and it's the same gap that top-down studies (Scientific Reports, UofA, CSU) have been documenting for years. For operators, the compliance signal is clear: assume federal reviewers will give more weight to measurement-based inventories, not reported volumes, in equivalency assessments. If you've been relying on default emission factors for pneumatics, tanks or compressor venting, 2027 is the year to validate those with actual OGI/aerial surveys. The 72% federal target is a hard number — whatever shape equivalency takes, the backstop numbers won't be loose."
+  },
+  {
+    "hash": "708b101ec55097f7",
+    "title": "The Canadian Press — 2027 outlook: Pacific Link submission in January, TMX hearings, Pathways decision, Ksi Lisims progress, AltaGas REEF start-up",
+    "url": "https://ca.finance.yahoo.com/news/key-milestones-coming-down-pipe-110008642.html",
+    "source": "Yahoo Finance (The Canadian Press)",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-27",
+    "excerpt": "Lauren Krugel's year-ahead piece lays out what Canada's energy patch is watching in 2027: Pacific Link partners submit to the Major Projects Office in January with conditions expected in September (analysts call the 2032 start-up date aggressive), TMX hearings start in January against the April 13, 2027 legislated deadline, and the Pathways carbon capture consortium is targeting a late-2027 FID. Also flagged: Prairie Connector progress, Ksi Lisims LNG milestones, and the AltaGas REEF propane/butane export terminal opening in late February.",
+    "categories": [
+      "oil",
+      "gas",
+      "lng",
+      "pipeline",
+      "regulatory",
+      "carbon_climate"
+    ],
+    "keywords_matched": [
+      "Pacific Link",
+      "Trans Mountain",
+      "Pathways",
+      "Ksi Lisims",
+      "AltaGas REEF",
+      "Prairie Connector",
+      "Major Projects Office"
+    ],
+    "score": 82,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-28T13:48:03Z",
+    "approved": true,
+    "vn_commentary": "This is the compliance calendar for 2027 in one article. Pacific Link is the big one — if MPO conditions land in September as predicted, we'll see a flood of ancillary permitting (Indigenous consultation obligations, surface rights, OHS plans) kick off through the back half of the year, and operators in the Edmonton-to-Prince Rupert corridor should start scoping ERP readiness and interface-with-pipeline procedures now. TMX hearings with an April 13 statutory deadline mean the CER is running hot through Q1, so expect compressed review timelines on other NEB-system applications. For the Pathways consortium, the late-2027 FID means the TIER emission performance credit modelling and CCUS ITC calculations need to be tight — if you're a participating operator, your accounting and HSE sides need to be talking. And don't miss the AltaGas REEF start-up in late February — new LPG export infrastructure in Prince Rupert means new emergency response coordination with the port, PRPA, Transport Canada, and surrounding First Nations."
+  },
+  {
+    "hash": "dbc72fd3a5b8cad6",
+    "title": "AER Notice of Application — Canadian Natural Resources Limited Jackfish In Situ Project (Applications 1964020 and 016-00224816)",
+    "url": "https://www.aer.ca/applications-and-notices/application-status-and-notices/notices/applications-1964020-and-016-00224816",
+    "source": "Alberta Energy Regulator",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-23",
+    "excerpt": "AER published a Notice of Application on December 23, 2026 for CNRL's Jackfish In Situ Project (applications 1964020 and 016-00224816). Jackfish is CNRL's SAGD oil sands operation in the Athabasca region. The notice period provides affected parties the opportunity to file statements of concern.",
+    "categories": [
+      "oil",
+      "regulatory",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "Jackfish",
+      "CNRL",
+      "In Situ",
+      "Notice of Application",
+      "AER"
+    ],
+    "score": 55,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2026-12-28T13:48:03Z",
+    "approved": true,
+    "vn_commentary": "A Jackfish Notice of Application right before the holidays is routine on its face, but the statement-of-concern deadline still runs over the Christmas break — if you're a landowner, First Nation, or neighbouring operator in the Athabasca region and have standing, you need to pull the application package from REDA/IAR this week and get your SOC drafted. For CNRL, any in situ scheme amendment or expansion touches Directive 051 (injection/disposal), Directive 017 (measurement), Directive 081 (water disposal — which was just revised December 17 under Bulletin 2026-49), and D056 energy development applications. Operators in the same corridor should note that AER is still processing routine SAGD applications through year-end, so don't assume submissions you've filed are sitting idle — compliance deadlines carry on."
   }
 ]
