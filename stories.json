@@ -4616,5 +4616,34 @@
     "added_at": "2026-12-28T13:48:03Z",
     "approved": true,
     "vn_commentary": "A Jackfish Notice of Application right before the holidays is routine on its face, but the statement-of-concern deadline still runs over the Christmas break — if you're a landowner, First Nation, or neighbouring operator in the Athabasca region and have standing, you need to pull the application package from REDA/IAR this week and get your SOC drafted. For CNRL, any in situ scheme amendment or expansion touches Directive 051 (injection/disposal), Directive 017 (measurement), Directive 081 (water disposal — which was just revised December 17 under Bulletin 2026-49), and D056 energy development applications. Operators in the same corridor should note that AER is still processing routine SAGD applications through year-end, so don't assume submissions you've filed are sitting idle — compliance deadlines carry on."
+  },
+  {
+    "hash": "f1b467cc3031ec76",
+    "title": "Canada Gazette Part I — Proposed Canada-Saskatchewan equivalency agreement on GHG emissions from electricity producers posted for 60-day comment (ECCC, Dec 26)",
+    "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-26/html/notice-avis-eng.html",
+    "source": "Canada Gazette, Part I, Volume 160, Number 52",
+    "jurisdiction": "Federal",
+    "published_at": "2026-12-26",
+    "excerpt": "Environment and Climate Change Canada posted notice in the Dec 26 Canada Gazette of a proposed equivalency agreement under CEPA 1999 s.10(4) that would recognize Saskatchewan's own 2027 regulations for controlling greenhouse gas emissions from electricity producers as equivalent to the federal Clean Electricity Regulations. The draft is on the CEPA Registry; comments or notices of objection are accepted for 60 days from publication. If signed, federal CER would not apply to SK's power sector where the provincial regime is in force.",
+    "categories": [
+      "power_electricity",
+      "carbon_climate",
+      "regulatory",
+      "environmental"
+    ],
+    "keywords_matched": [
+      "CEPA 1999",
+      "equivalency agreement",
+      "Clean Electricity Regulations",
+      "Saskatchewan",
+      "GHG emissions",
+      "electricity producers"
+    ],
+    "score": 88,
+    "tier": 1,
+    "is_update": false,
+    "added_at": "2026-12-29T13:46:30Z",
+    "approved": true,
+    "vn_commentary": "This is a meaningful development for Saskatchewan's power generators. For two years SK has publicly rejected the federal Clean Electricity Regulations as unworkable on a coal-and-gas-heavy grid. A CEPA s.10(4) equivalency agreement is the formal off-ramp: if Ottawa and SK sign, the province's own 2027 rules take precedence and federal CER sits on the shelf for SK facilities. The 60-day comment window (closing late February) is the one chance for operators and emitters to shape the compliance pathway before it's locked in. I'd be reading the draft equivalency terms closely — the devil is in the metrics, the emission intensity targets, and whether SaskPower's thermal fleet gets the runway the province has been asking for. If you run a generation asset, cogen, or an industrial self-generator in SK, your compliance planning for 2027 and beyond just got a lot clearer, but the window to influence it is tight."
   }
 ]
