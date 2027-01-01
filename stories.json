@@ -4671,5 +4671,89 @@
     "added_at": "2026-12-31T13:55:00Z",
     "approved": true,
     "vn_commentary": "This is the one to watch for anyone financing gas-fired power, cogen, or carbon-capture retrofits across the WCSB. The Taxonomy Council's first 45 'eligibility rulebooks' decide which investments can be labelled green or transition under a made-in-Canada framework that pension funds, major banks and procurement officers will start screening against. Electricity is where the energy industry is most directly exposed: the Council is openly debating whether abated gas (new build with a 2035 cutoff, existing fleet only, or nothing at all) earns a transition label. If your operators, developers, or lenders are counting on CCS-equipped gas plants carrying a credible green or transition stamp, Feb 12 is when industry comments have to be in. Silence now means wearing whatever the Council settles in early 2027."
+  },
+  {
+    "hash": "76c5e31a681641a2",
+    "title": "Cassels — Data Centre State of Play: December 2026 (AESO Connection Rules for distribution-connected loads + BYOG1 countdown)",
+    "url": "https://cassels.com/our-insights/data-centre-state-of-play-december-2026/",
+    "source": "Cassels Brock & Blackwell LLP",
+    "jurisdiction": "Alberta",
+    "published_at": "2026-12-23",
+    "excerpt": "Cassels' quarter-end state-of-play ties together AESO's revised Connection Rules for distribution-connected data centres (released December 2, 2026), the January 6, 2027 BYOG1 intake, Alberta's 20 MW large-load threshold (effective Dec 11), and Ontario's finalized Data Centre Playbook with a new Class C electricity rate for loads over 1 MW. It flags the AESO BYOG1 bridging limit of 0 MW and the 1,250 MW cap on tethered data-centre load with underutilized or mothballed generation.",
+    "categories": [
+      "data_centers",
+      "power_electricity",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "AESO Connection Rules",
+      "BYOG1",
+      "data centre",
+      "distribution-connected",
+      "Ontario Data Centre Playbook",
+      "Class C rate"
+    ],
+    "score": 80,
+    "tier": 1,
+    "is_update": true,
+    "added_at": "2027-01-01T14:00:00Z",
+    "approved": true,
+    "vn_commentary": "This is the piece to read before the BYOG1 window opens next Tuesday. Two things matter for our operators and power-sector clients: first, AESO's December 2 Connection Rules for distribution-connected data centres are now active and anyone trying to serve an AI load behind an ATCO or ENMAX distribution interconnect has to comply from day one — not after the window closes. Second, the 1,250 MW cap on tethered data-centre load with underutilized or mothballed generation is a real ceiling, and with BYOG1's bridging limit at 0 MW, there is no on-ramp for a project that is late to queue. If you're on the gen side thinking about mothballed gas restarts to serve a data-centre load, get in early. Ontario's new Class C rate for loads over 1 MW is also a useful reference point for arguing where Alberta's allocation should land on cost-recovery fairness."
+  },
+  {
+    "hash": "7167147d2c47f61c",
+    "title": "Enbridge shelves Weyburn's Seven Stars 200 MW wind project — 2027 construction start called off, sale on the table",
+    "url": "https://pipelineonline.ca/weyburns-seven-stars-wind-project-not-be-proceeding/",
+    "source": "Pipeline Online",
+    "jurisdiction": "Saskatchewan",
+    "published_at": "2026-12-22",
+    "excerpt": "Enbridge confirmed the Seven Stars Energy Project near Weyburn 'will not be proceeding as originally anticipated' and that construction will not begin in 2027 as planned, because commercial conditions were not established. Enbridge says no final decision has been made on the project's future and is considering options including a possible sale. The Saskatchewan government says it still expects 200 MW of wind generation from this project or others to come on-line.",
+    "categories": [
+      "power_electricity",
+      "regulatory"
+    ],
+    "keywords_matched": [
+      "Seven Stars",
+      "Enbridge",
+      "wind",
+      "Weyburn",
+      "Saskatchewan",
+      "renewable",
+      "200 MW"
+    ],
+    "score": 74,
+    "tier": 2,
+    "is_update": false,
+    "added_at": "2027-01-01T14:00:00Z",
+    "approved": true,
+    "vn_commentary": "Another reminder that Saskatchewan's renewable build-out is not moving in a straight line. Seven Stars was a flagship 200 MW wind project inside the Estevan coal-retirement envelope, and Enbridge stepping back mid-development tells me the commercial frame — PPA terms, grid congestion costs, capacity payments — isn't penciling out without a clearer path through SaskPower's procurement. For developers I'd take this as a signal to stress-test your own PPAs and interconnection assumptions against the revised 2030 coal-off date and the north-south interconnection timeline. For landowners and contractors who were counting on 2027 construction, start conversations now about alternative work — Enbridge hasn't ruled out a sale, but a new owner would restart permitting review, BRIA consultation and environmental approvals, and that is an 18-to-24-month reset minimum."
+  },
+  {
+    "hash": "f72ccc6097588cf6",
+    "title": "Saskatchewan's Dec 1 Crown oil & gas land sale brings in $19.8M — fiscal year now at $84M with one offering left",
+    "url": "https://pipelineonline.ca/december-crown-land-sale-brings-in-a-healthy-19-8-million/",
+    "source": "Pipeline Online",
+    "jurisdiction": "Saskatchewan",
+    "published_at": "2026-12-07",
+    "excerpt": "Saskatchewan's December 1, 2026 Crown oil and gas public offering raised $19,780,257 on 133 parcels (128 leases, 5 licences), led by the Estevan area at $10.54M and Swift Current at $7.74M. Cumulative 2026-27 offering revenue reached about $84M with one offering left on February 2, 2027. Historical averages put the province well ahead of its $59M projection for the year.",
+    "categories": [
+      "oil",
+      "gas",
+      "land_management"
+    ],
+    "keywords_matched": [
+      "Crown land sale",
+      "Saskatchewan",
+      "mineral rights",
+      "land tenure",
+      "Estevan",
+      "Swift Current"
+    ],
+    "score": 68,
+    "tier": 3,
+    "is_update": true,
+    "added_at": "2027-01-01T14:00:00Z",
+    "approved": true,
+    "vn_commentary": "$19.8M is a solid number heading into Q4, and the geographic split — Estevan and Swift Current carrying it — tells you where the acquisition appetite sits: Bakken light oil and Shaunavon play. For operators planning 2027 drill programs, this is the signal that the province's framework (flow-through royalty regimes, Oil Infrastructure Investment Program, SPIR) is pulling capital back to the southeast and southwest. One offering left on February 2, and a tender there will round out what looks like a strong year for Crown revenue. If you're a licensee, this is also when to double-check your Financial Security and Site Closure posture — every new lease you pick up here is a future closure obligation, and the LLR methodology keeps tightening."
   }
 ]
